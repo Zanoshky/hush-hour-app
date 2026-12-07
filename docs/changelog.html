@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What's new · Hush Hour user guide</title>
+<meta name="description" content="Every version of White Noise &amp; Sleep: Hush Hour for Android, newest first, with what changed in each.">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="What's new · Hush Hour user guide">
+<meta property="og:description" content="Every version of White Noise &amp; Sleep: Hush Hour for Android, newest first, with what changed in each.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jetbrains-mono-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>:root {
+color-scheme: light dark;
+--zs-fill: #004cc0;
+--zs-on-fill: #ffffff;
+--zs-glow: #0068ff;
+--zs-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+--zs-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+--zs-fs: 1;
+--zs-type-screen-title: calc(27px * var(--zs-fs));
+--zs-type-app-bar-title: calc(22px * var(--zs-fs));
+--zs-type-pro-headline: calc(22px * var(--zs-fs));
+--zs-type-sheet-title: calc(18px * var(--zs-fs));
+--zs-type-sheet-title-big: calc(22px * var(--zs-fs));
+--zs-type-section-label: calc(13px * var(--zs-fs));
+--zs-type-panel-value: calc(19px * var(--zs-fs));
+--zs-type-number: calc(20px * var(--zs-fs));
+--zs-type-version: calc(17px * var(--zs-fs));
+--zs-type-body: calc(15px * var(--zs-fs));
+--zs-type-key: calc(15px * var(--zs-fs));
+--zs-type-key-main: calc(16px * var(--zs-fs));
+--zs-type-header-key: calc(13px * var(--zs-fs));
+--zs-type-item-name: calc(15px * var(--zs-fs));
+--zs-type-feature-name: calc(15px * var(--zs-fs));
+--zs-type-pitch: calc(14.5px * var(--zs-fs));
+--zs-type-hint: calc(14px * var(--zs-fs));
+--zs-type-small: calc(13.5px * var(--zs-fs));
+--zs-type-feature-line: calc(13px * var(--zs-fs));
+--zs-type-nav-label: calc(12.5px * var(--zs-fs));
+--zs-type-chip: calc(12.5px * var(--zs-fs));
+--zs-type-meta: calc(12.5px * var(--zs-fs));
+--zs-type-axis: calc(12px * var(--zs-fs));
+--zs-r-plate: 16px;
+--zs-r-key: 14px;
+--zs-r-key-focus-inner: 10px;
+--zs-r-header-key: 12px;
+--zs-r-icon-button: 12px;
+--zs-r-row: 12px;
+--zs-r-note: 12px;
+--zs-r-theme-tile: 14px;
+--zs-r-tile-preview: 9px;
+--zs-r-feature-tile: 10px;
+--zs-r-list-icon: 10px;
+--zs-r-sheet-top: 24px;
+--zs-r-grab: 4px;
+--zs-r-pill: 999px;
+--zs-r-chip: 999px;
+--zs-r-switch: 999px;
+--zs-key-h: 52px;
+--zs-header-key-h: 48px;
+--zs-touch: 48px;
+--zs-row-h: 52px;
+--zs-item-h: 56px;
+--zs-nav-item-h: 56px;
+--zs-pill-w: 60px;
+--zs-pill-h: 32px;
+--zs-pro-row-h: 60px;
+--zs-content-max: 1100px;
+--zs-press-ms: 70ms;
+--zs-release-ms: 140ms;
+--zs-look-ms: 250ms;
+--zs-pill-ms: 200ms;
+--zs-s0: 2px;
+--zs-s1: 4px;
+--zs-s2: 6px;
+--zs-s3: 8px;
+--zs-s4: 10px;
+--zs-s5: 12px;
+--zs-s6: 14px;
+--zs-s7: 16px;
+--zs-s8: 18px;
+--zs-s9: 22px;
+--zs-s10: 26px;
+--zs-s11: 28px;
+--zs-s12: 32px;
+--zs-s13: 48px;
+--zs-ground: #f6f7f9;
+--zs-plate: #ffffff;
+--zs-well: #eceef2;
+--zs-line: #dfe2e8;
+--zs-edge: #7b808c;
+--zs-bevel: #ffffff;
+--zs-text: #121418;
+--zs-soft: #3d414a;
+--zs-blue: #0a45ad;
+--zs-on-blue: #ffffff;
+--zs-ok: #0a5530;
+--zs-warn: #5c3a00;
+--zs-bad: #931313;
+--zs-scrim: rgba(18,20,24,.38);
+--zs-chosen: #e8f0ff;
+--zs-on-chosen: #0a3f9e;
+--zs-risky-fill: #fde8e7;
+--zs-risky-text: #8a1010;
+--zs-risky-line: #d42a20;
+--zs-live-dot: #1a7f4b;
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-look]), :root[data-look="auto"] {
+--zs-ground: #000000;
+--zs-plate: #0d0d10;
+--zs-well: #16171b;
+--zs-line: #24252b;
+--zs-edge: #646771;
+--zs-bevel: #34363e;
+--zs-text: #ffffff;
+--zs-soft: #b6b8c0;
+--zs-blue: #7aaeff;
+--zs-on-blue: #04132e;
+--zs-ok: #6fdc9b;
+--zs-warn: #f2c06b;
+--zs-bad: #ff9d97;
+--zs-scrim: rgba(0,0,0,.6);
+--zs-chosen: #0a2350;
+--zs-on-chosen: #ffffff;
+--zs-risky-fill: #2a0d10;
+--zs-risky-text: #ffb4ae;
+--zs-risky-line: #ff5a4f;
+--zs-live-dot: #3ecf8e;
+}
+}
+:root[data-look="light"] {
+color-scheme: light;
+--zs-ground: #f6f7f9;
+--zs-plate: #ffffff;
+--zs-well: #eceef2;
+--zs-line: #dfe2e8;
+--zs-edge: #7b808c;
+--zs-bevel: #ffffff;
+--zs-text: #121418;
+--zs-soft: #3d414a;
+--zs-blue: #0a45ad;
+--zs-on-blue: #ffffff;
+--zs-ok: #0a5530;
+--zs-warn: #5c3a00;
+--zs-bad: #931313;
+--zs-scrim: rgba(18,20,24,.38);
+--zs-chosen: #e8f0ff;
+--zs-on-chosen: #0a3f9e;
+--zs-risky-fill: #fde8e7;
+--zs-risky-text: #8a1010;
+--zs-risky-line: #d42a20;
+--zs-live-dot: #1a7f4b;
+}
+:root[data-look="dark"] {
+color-scheme: dark;
+--zs-ground: #111215;
+--zs-plate: #18191d;
+--zs-well: #1f2126;
+--zs-line: #2a2c33;
+--zs-edge: #6c707b;
+--zs-bevel: #3a3d46;
+--zs-text: #eceef2;
+--zs-soft: #b5b8c1;
+--zs-blue: #86b6ff;
+--zs-on-blue: #04132e;
+--zs-ok: #6fdc9b;
+--zs-warn: #f2c06b;
+--zs-bad: #ff9d97;
+--zs-scrim: rgba(0,0,0,.55);
+--zs-chosen: #0a2350;
+--zs-on-chosen: #ffffff;
+--zs-risky-fill: #2a0d10;
+--zs-risky-text: #ffb4ae;
+--zs-risky-line: #ff5a4f;
+--zs-live-dot: #3ecf8e;
+}
+:root[data-look="black"] {
+color-scheme: dark;
+--zs-ground: #000000;
+--zs-plate: #0d0d10;
+--zs-well: #16171b;
+--zs-line: #24252b;
+--zs-edge: #646771;
+--zs-bevel: #34363e;
+--zs-text: #ffffff;
+--zs-soft: #b6b8c0;
+--zs-blue: #7aaeff;
+--zs-on-blue: #04132e;
+--zs-ok: #6fdc9b;
+--zs-warn: #f2c06b;
+--zs-bad: #ff9d97;
+--zs-scrim: rgba(0,0,0,.6);
+--zs-chosen: #0a2350;
+--zs-on-chosen: #ffffff;
+--zs-risky-fill: #2a0d10;
+--zs-risky-text: #ffb4ae;
+--zs-risky-line: #ff5a4f;
+--zs-live-dot: #3ecf8e;
+}
+@media (prefers-reduced-motion: reduce) { :root { --zs-press-ms: 0ms; --zs-release-ms: 0ms; --zs-look-ms: 0ms; --zs-pill-ms: 0ms; } }
+@font-face { font-family: Inter; src: url(fonts/inter-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url(fonts/inter-semibold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url(fonts/jetbrains-mono-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { --hh-live: #353f9e; }
+@media (prefers-color-scheme: dark) { :root:not([data-look]), :root[data-look="auto"] { --hh-live: #aab7ff; } }
+:root[data-look="light"] { --hh-live: #353f9e; }
+:root[data-look="dark"], :root[data-look="black"] { --hh-live: #aab7ff; }
+* { box-sizing: border-box; }
+html { background: var(--zs-ground); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; color: var(--zs-text); background: var(--zs-ground); font: 400 1.0625rem/1.6 var(--zs-sans); -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--zs-blue); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--zs-glow); outline-offset: 3px; border-radius: var(--zs-r-row); }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 20; background: var(--zs-fill); color: var(--zs-on-fill); padding: 12px 18px; border-radius: var(--zs-r-key); font-weight: 600; }
+.skip:focus { left: 12px; }
+.wrap { width: min(var(--zs-content-max), 100% - 40px); margin-inline: auto; }
+h1, h2, .lbl { font-family: var(--zs-mono); font-weight: 700; letter-spacing: 0; margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
+h1 { font-size: clamp(2rem, 5.2vw, 3rem); line-height: 1.12; }
+h2 { font-size: clamp(1.375rem, 3vw, 1.75rem); line-height: 1.2; margin: 44px 0 12px; }
+h3, .h3 { font: 600 1.125rem/1.35 var(--zs-sans); margin: 0; }
+.lbl { font-size: .875rem; color: var(--zs-soft); margin: 0 0 10px; }
+p { margin: 0; }
+p + p { margin-top: 12px; }
+.bar { position: sticky; top: 0; z-index: 10; background: var(--zs-ground); border-bottom: 1px solid var(--zs-line); padding-top: env(safe-area-inset-top, 0px); }
+.bar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; min-height: 64px; padding-block: 8px; }
+.brand { display: flex; align-items: center; gap: 10px; min-height: 48px; color: var(--zs-text); text-decoration: none; font: 700 1.25rem/1 var(--zs-mono); white-space: nowrap; }
+.brand img { width: 34px; height: 34px; border-radius: 9px; }
+.bar nav { display: flex; align-items: center; gap: 4px; }
+.bar nav a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; border-radius: var(--zs-r-row); color: var(--zs-soft); font-weight: 600; font-size: .9375rem; text-decoration: none; white-space: nowrap; }
+.bar nav a:hover, .bar nav a[aria-current] { color: var(--zs-text); background: var(--zs-well); }
+@media (max-width: 760px) { .hide-s { display: none !important; } }
+.key { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: var(--zs-key-h); padding: 0 22px; border-radius: var(--zs-r-key); border: 1px solid transparent; font: 600 1rem/1.2 var(--zs-sans); text-decoration: none; text-align: center; cursor: pointer; transition: transform var(--zs-release-ms) ease, filter var(--zs-release-ms) ease; }
+.key:active { transform: scale(.97); transition-duration: var(--zs-press-ms); }
+.key.filled, .bar nav a.key { color: var(--zs-on-fill); background: linear-gradient(var(--zs-fill), var(--zs-fill)) padding-box, linear-gradient(to bottom, rgba(255,255,255,.32), color-mix(in srgb, var(--zs-fill) 65%, #000) 45%) border-box; }
+.key.filled:hover, .bar nav a.key:hover { color: var(--zs-on-fill); filter: brightness(1.08); }
+.bar nav a.key { min-height: 48px; padding: 0 18px; border-radius: var(--zs-r-header-key); }
+.key.tonal { color: var(--zs-text); background: linear-gradient(var(--zs-well), var(--zs-well)) padding-box, linear-gradient(to bottom, var(--zs-bevel), var(--zs-line) 45%) border-box; }
+.keys { display: grid; gap: 10px; margin-top: 28px; max-width: 34rem; }
+@media (min-width: 35em) { .keys { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
+.plate { background: var(--zs-plate); border: 1px solid var(--zs-line); border-radius: var(--zs-r-plate); box-shadow: 0 1px 0 var(--zs-bevel) inset; }
+.page { position: relative; isolation: isolate; padding-block: 40px 72px; }
+.page::before { content: ""; position: absolute; inset: 0 0 auto; height: 320px; z-index: -1; pointer-events: none; background: radial-gradient(60% 100% at 50% 0%, color-mix(in srgb, var(--zs-glow) 12%, transparent), transparent); }
+.lede { margin-top: 16px; max-width: 40rem; color: var(--zs-soft); font-size: clamp(1.0625rem, 1.8vw, 1.25rem); }
+.doc { max-width: 46rem; overflow-wrap: break-word; }
+.doc p, .doc li { color: var(--zs-soft); }
+.doc strong, .doc b { color: var(--zs-text); font-weight: 600; }
+.doc ul, .doc ol { padding-left: 1.3em; }
+.doc li + li { margin-top: 6px; }
+dl.rows { margin: 16px 0 0; padding: 4px 0; }
+dl.rows > div { padding: 14px 18px; }
+dl.rows > div + div { border-top: 1px solid var(--zs-line); }
+dl.rows dt { font-weight: 600; color: var(--zs-text); }
+dl.rows dd { margin: 2px 0 0; color: var(--zs-soft); }
+.with-shot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (min-width: 840px) { .with-shot { grid-template-columns: minmax(0, 1fr) 260px; gap: 56px; } .with-shot > figure { position: sticky; top: 88px; margin-top: 44px; } }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; aspect-ratio: 9 / 20; border-radius: 20px; border: 1px solid var(--zs-line); background: var(--zs-plate); }
+.with-shot > figure { max-width: 260px; }
+figcaption { margin-top: 10px; font-weight: 600; }
+figcaption span { display: block; font-weight: 400; color: var(--zs-soft); font-size: .9375rem; }
+.shots { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 32px 0 0; padding: 0; list-style: none; }
+@media (min-width: 840px) { .shots { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; } }
+.cards { display: grid; gap: 12px; margin-top: 24px; }
+@media (min-width: 840px) { .cards { grid-template-columns: 1fr 1fr; } }
+.card { padding: 22px; display: flex; flex-direction: column; gap: 6px; }
+.card p { color: var(--zs-soft); }
+.card .key { margin-top: auto; align-self: start; }
+.card p:last-of-type { margin-bottom: 14px; }
+.mail { color: var(--zs-text); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+footer { border-top: 1px solid var(--zs-line); padding: 28px 0 calc(28px + env(safe-area-inset-bottom, 0px)); color: var(--zs-soft); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
+footer nav { display: flex; flex-wrap: wrap; gap: 2px; margin-inline: -12px; }
+footer nav a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 12px; color: var(--zs-soft); border-radius: var(--zs-r-row); }
+footer nav a:hover, footer nav a[aria-current] { color: var(--zs-text); }
+footer .lic { flex-basis: 100%; font-size: .9375rem; }
+@media (min-width: 2200px) { html { font-size: 130%; } .wrap { width: min(1600px, 100% - 96px); } }
+@media (min-width: 3200px) { html { font-size: 180%; } .wrap { width: min(2400px, 100% - 160px); } }
+@media (prefers-reduced-motion: reduce) { .key { transition: none; } .key:active { transform: none; } }.perm{padding:10px 14px;border-bottom:1px solid var(--zs-line)}.perm:last-child{border-bottom:0}.perm span{display:block;color:var(--zs-soft)}.perm code{font-size:.8em}.plate{padding:6px 4px;margin:12px 0}.plate ul{margin:8px 0}.timeline{list-style:none;padding:0}.timeline>li{padding:10px 0;border-top:1px solid var(--zs-line)}.timeline h2{font-size:1rem}.timeline .meta,.meta{color:var(--zs-soft);font-weight:400;margin-left:8px;font-size:.85rem}.chip{border:1px solid var(--zs-line);border-radius:999px;padding:1px 8px;font-size:.75rem;margin-left:8px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34"><span>Hush Hour</span></a>
+    <nav aria-label="Guide pages"><a class="hide-s" href="index.html">Home</a><a class="hide-s" href="guide.html">Guide</a><a class="hide-s" href="faq.html">Questions</a><a class="hide-s" href="changelog.html" aria-current="page">What's new</a><a class="hide-s" href="report.html">Report a bug</a><a class="key" href="https://play.google.com/store/apps/details?id=com.zanoshky.hushhour&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dhush-hour-2026-11">Get the app</a></nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+
+    <div class="doc">
+    <p class="lbl">What's new</p>
+    <h1>What's new</h1>
+    <p>Every version of Hush Hour, newest first. The latest is 1.17 (build 39), on Google Play. The build number is the number Google Play shows for each update.</p>
+
+<ol class="timeline">
+  <li class="latest">
+    <h2>1.17 <span class="chip">Latest</span><span class="meta">build 39, <time datetime="2026-12-01">2026-12-01</time></span></h2>
+    <ul><li>Language names now fit without breaking inside a word.</li></ul>
+  </li>
+  <li>
+    <h2>1.16 <span class="meta">build 38, <time datetime="2026-12-01">2026-12-01</time></span></h2>
+    <ul><li>Fixed a rare crash at start on some Android 16 phones.</li></ul>
+  </li>
+  <li>
+    <h2>1.15 <span class="meta">build 37, <time datetime="2026-11-30">2026-11-30</time></span></h2>
+    <ul><li>Even spacing on every screen: cards, labels and keys sit the same distance apart everywhere.</li></ul>
+  </li>
+  <li>
+    <h2>1.14 <span class="meta">build 36, <time datetime="2026-11-26">2026-11-26</time></span></h2>
+    <ul><li>Text sizes are simpler and easier to read.</li></ul>
+  </li>
+  <li>
+    <h2>1.13 <span class="meta">build 35, <time datetime="2026-11-26">2026-11-26</time></span></h2>
+    <ul><li>Page titles are smaller, so more of each page fits on the screen.</li></ul>
+  </li>
+  <li>
+    <h2>1.12 <span class="meta">build 34, <time datetime="2026-11-25">2026-11-25</time></span></h2>
+    <ul><li>Settings is tidier: About and the widget have pages of their own, and Privacy, Help and About sit at the end.</li></ul>
+  </li>
+  <li>
+    <h2>1.11 <span class="meta">build 33, <time datetime="2026-11-24">2026-11-24</time></span></h2>
+    <ul><li>Settings, Language: pick the app's language, or follow the phone.</li></ul>
+  </li>
+  <li>
+    <h2>1.10 <span class="meta">build 32, <time datetime="2026-11-21">2026-11-21</time></span></h2>
+    <ul><li>Fewer crashes in some languages.</li></ul>
+  </li>
+  <li>
+    <h2>1.9 <span class="meta">build 31, <time datetime="2026-11-20">2026-11-20</time></span></h2>
+    <ul><li>You can add the widget from Settings.</li></ul>
+  </li>
+  <li>
+    <h2>1.8 <span class="meta">build 30, <time datetime="2026-11-20">2026-11-20</time></span></h2>
+    <ul><li>The app is now better protected.</li></ul>
+  </li>
+  <li>
+    <h2>1.7 <span class="meta">build 29, <time datetime="2026-11-20">2026-11-20</time></span></h2>
+    <ul><li>Back and the page title now share one row on every page.</li></ul>
+  </li>
+  <li>
+    <h2>1.6 <span class="meta">build 28, <time datetime="2026-11-19">2026-11-19</time></span></h2>
+    <ul><li>Your mixes and settings now come back when you restore a backup or move to a new phone.</li><li>Hush Hour is now made for phones and tablets only.</li></ul>
+  </li>
+  <li>
+    <h2>1.5 <span class="meta">build 27, <time datetime="2026-11-13">2026-11-13</time></span></h2>
+    <ul><li>Maintenance and fixes: more stable, with updated libraries.</li></ul>
+  </li>
+  <li>
+    <h2>1.4 <span class="meta">build 26, <time datetime="2026-11-12">2026-11-12</time></span></h2>
+    <ul><li>Maintenance and fixes: more stable.</li></ul>
+  </li>
+  <li>
+    <h2>1.3 <span class="meta">build 25, <time datetime="2026-11-12">2026-11-12</time></span></h2>
+    <ul><li>Maintenance and fixes.</li></ul>
+  </li>
+  <li>
+    <h2>1.2 <span class="meta">build 24, <time datetime="2026-11-12">2026-11-12</time></span></h2>
+    <ul><li>Hush Hour opens faster.</li><li>When a new version is ready, a note asks you to restart, never while a sound plays.</li></ul>
+  </li>
+  <li>
+    <h2>1.1 <span class="meta">build 23, <time datetime="2026-11-09">2026-11-09</time></span></h2>
+    <ul><li>Text in Polish, Czech, Romanian, Hungarian, Vietnamese, Greek, Ukrainian, Russian and Turkish now shows in the app's own fonts.</li><li>A simpler Settings page: the support card is gone.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.21 <span class="meta">build 22, <time datetime="2026-11-07">2026-11-07</time></span></h2>
+    <ul><li>A simpler Settings page: the support card is gone.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.20 <span class="meta">build 21, <time datetime="2026-11-05">2026-11-05</time></span></h2>
+    <ul><li>Hush Hour now needs Android 10 or newer.</li><li>Small fixes under the hood.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.19 <span class="meta">build 20, <time datetime="2026-11-04">2026-11-04</time></span></h2>
+    <ul><li>Sounds now loop without a break: the short pause at the end of each sound is gone.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.18 <span class="meta">build 19, <time datetime="2026-11-03">2026-11-03</time></span></h2>
+    <ul><li>When Keep it quiet holds the sound back, a line under Overall level says so. Tap it for full volume.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.17 <span class="meta">build 18, <time datetime="2026-11-02">2026-11-02</time></span></h2>
+    <ul><li>Hush Hour draws edge to edge the way newer Android expects, behind the status bar and the buttons, on every phone.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.16 <span class="meta">build 17, <time datetime="2026-11-02">2026-11-02</time></span></h2>
+    <ul><li>Hush Hour speaks 11 languages and runs on Android TV and Google TV.</li><li>On tablets the timer choices line up with the cards.</li><li>The bottom bar no longer keeps a grey box after you switch sections.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.15 <span class="meta">build 16, <time datetime="2026-11-02">2026-11-02</time></span></h2>
+    <ul><li>On tablets the sleep timer choices now line up with the cards.</li><li>Small tidy ups.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.14 <span class="meta">build 15, <time datetime="2026-11-02">2026-11-02</time></span></h2>
+    <ul><li>Hush Hour now speaks 11 languages: English, German, Spanish, French, Hindi, Indonesian, Japanese, Korean, Portuguese, Russian and Turkish, and you can pick one just for the app.</li><li>On a mix card the Delete key lines up with the name and its focus ring shows in full.</li><li>New TV screenshots.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.13 <span class="meta">build 14, <time datetime="2026-11-01">2026-11-01</time></span></h2>
+    <ul><li>Hush Hour now runs on Android TV and Google TV: move with the remote, play from the first button, step each sound's level, set a timer from the side and scan links with your phone.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.12 <span class="meta">build 13, <time datetime="2026-11-01">2026-11-01</time></span></h2>
+    <ul><li>Tablets and wide screens use the room better, with Settings and Mixes in two columns.</li><li>Help sits right on Settings, with the guide, bug reports and the privacy policy one tap away.</li><li>If there is nothing to save in Mixes, the reason shows right under the box you tapped.</li><li>Small tidy ups.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.11 <span class="meta">build 12, <time datetime="2026-11-01">2026-11-01</time></span></h2>
+    <ul><li>Settings is tidier: every row is one size, and Help and About hold only what they need.</li><li>Settings pages open full screen, with Back at the top.</li><li>A new install follows your phone's light or dark look.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.10 <span class="meta">build 11, <time datetime="2026-10-31">2026-10-31</time></span></h2>
+    <ul><li>The Support the developer card in Settings now reads more simply, so the coffee is not mentioned twice.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.9 <span class="meta">build 10, <time datetime="2026-10-31">2026-10-31</time></span></h2>
+    <ul><li>Settings is now in the bar at the bottom, next to Sounds and Mixes, with short pages for Look, Sleep timer, Sound, Privacy and Help.</li><li>Sound tiles show the icon beside the name, in even rows.</li><li>Settings rows are larger and easier to read and tap.</li><li>Privacy says each thing once, and About is short and clear.</li><li>An empty mix explains what it is for.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.8 <span class="meta">build 9, <time datetime="2026-10-31">2026-10-31</time></span></h2>
+    <ul><li>A fresh look: pick Follow the phone, Light, Dark or Black, with Dark still the default.</li><li>Sounds and Mixes sit in a bottom bar, and picking a mix plays it right away.</li><li>Settings is tidier, with a clear Privacy section and an About card.</li><li>A restart while playing keeps your sleep timer going.</li><li>Easier to use with large text and on tablets, and it uses less battery while playing.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.7 <span class="meta">build 8, <time datetime="2026-10-27">2026-10-27</time></span></h2>
+    <ul><li>Welcome to Hush Hour. Real recordings: rain, sea, stream, forest, wind, crickets and fire, plus white, pink and brown noise.</li><li>Mix up to eight sounds, or start from nine ready made mixes.</li><li>A clear timer dial that shows when the sound goes silent.</li><li>A sleep timer up to 2 h 30 or all night, with a slow fade out.</li><li>Keeps playing with the screen off, with lock screen controls and a widget.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.6 <span class="meta">build 7, <time datetime="2026-10-27">2026-10-27</time></span></h2>
+    <ul><li>Every title, number and quiet line is now set in one clean sans, Inter, for a calmer and more even look.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.5 <span class="meta">build 6, <time datetime="2026-10-26">2026-10-26</time></span></h2>
+    <ul><li>Every sound is now cut from the original lossless recording instead of a compressed copy: clearer rain, wider stereo, softer hiss.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.4 <span class="meta">build 5, <time datetime="2026-10-26">2026-10-26</time></span></h2>
+    <ul><li>Clearer, sturdier lettering for the clock, the timer and every title, easier to read at night and with big text.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.3 <span class="meta">build 4, <time datetime="2026-10-26">2026-10-26</time></span></h2>
+    <ul><li>A new look: a calm night blue ground with one soft moonlight accent, easy to read in the dark.</li><li>The sleep timer is now a dial that shows the time left at a glance.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.2 <span class="meta">build 3, <time datetime="2026-10-26">2026-10-26</time></span></h2>
+    <ul><li>Quick double taps no longer open two screens or toggle play twice.</li><li>Play and pause feel steadier, and the sleep timer now counts from when you press play.</li><li>Big text and narrow screens stack the mix rows so nothing is cut off.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.1 <span class="meta">build 2, <time datetime="2026-10-26">2026-10-26</time></span></h2>
+    <ul><li>Fixes a crash when opening the mix panel on Android 7 to 9.</li><li>Playback restarts more safely after Android stops the app in the background.</li><li>Settings now says Hush Hour is for rest, not medical care, and to talk to a doctor about sleep problems.</li></ul>
+  </li>
+  <li>
+    <h2>1.0.0 <span class="meta">build 1, <time datetime="2026-10-18">2026-10-18</time></span></h2>
+    <ul><li>First release: seventeen real sounds, mixes, a sleep timer that fades out, a living night scene and a widget.</li></ul>
+  </li>
+</ol>
+
+    </div>
+
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Hush Hour by <a href="https://zanoski.com">Marko Zanoski</a></span>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="guide.html">User guide</a><a href="faq.html">Questions</a><a href="changelog.html" aria-current="page">What's new</a><a href="report.html">Report a bug</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <p class="lic">Guide text and images are shared under CC BY 4.0. The Hush Hour app itself is proprietary.</p>
+  </div>
+</footer>
+</body>
+</html>
