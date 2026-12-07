@@ -3,6 +3,6 @@ contact_links:
   - name: User guide
     url: https://zanoshky.github.io/hush-hour-app/
     about: Sounds, mixes, the sleep timer, the widget and answers to common questions.
-  - name: hushhour.zanoski.com
-    url: https://hushhour.zanoski.com
-    about: The Hush Hour website, with the privacy policy and contact details.
+  - name: Privacy policy
+    url: https://zanoshky.github.io/hush-hour-app/privacy.html
+    about: What Hush Hour keeps on your phone, and contact details.

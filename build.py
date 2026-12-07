@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the guide pages in docs/ from the bodies below. Run after any edit and commit docs/. Fails on any dash.
 
-The look is the Zanoshky Standard, the same as hushhour.zanoski.com: docs/tokens.css is a copy of the house
+The look is the Zanoshky Standard, the same as the Hush Hour app: docs/tokens.css is a copy of the house
 tokens (never edit it here), docs/style.css the guide's own parts. Both are inlined into every page so no
 stylesheet holds up the first paint. Every screenshot in docs/img is a real capture of the app."""
 import re
@@ -10,8 +10,7 @@ from pathlib import Path
 D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/hush-hour-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.hushhour&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dhush-hour-2026-11"
-SITE = "https://hushhour.zanoski.com"
-NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("report.html", "Report a bug")]
+NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("changelog.html", "What's new"), ("report.html", "Report a bug")]
 
 CSS = "\n".join((D / f).read_text() for f in ("tokens.css", "style.css"))
 CSS = re.sub(r"/\*.*?\*/", "", CSS, flags=re.S)
@@ -33,8 +32,8 @@ def page(name, title, desc, body):
             raise SystemExit(f"{name}: dash {bad!r} in copy")
     nav = "".join(f'<a class="hide-s" href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in NAV)
     foot = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in
-                   [(SITE, "Home"), ("index.html", "User guide"), ("faq.html", "Questions"), ("report.html", "Report a bug"),
-                    (f"{SITE}/privacy", "Privacy"), (f"{SITE}/terms", "Terms")])
+                   [("index.html", "Home"), ("guide.html", "User guide"), ("faq.html", "Questions"), ("changelog.html", "What's new"),
+                    ("report.html", "Report a bug"), ("privacy.html", "Privacy"), ("terms.html", "Terms")])
     html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -219,7 +218,7 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <p>Each sound is a loop of two to four minutes that joins without a seam, starts at a new point every time, and drifts a little in level, so it should never sound the same twice. If you can hear a click or a jump in one sound, please report it with the sound's name.</p>
 
     <h2>Does it use the internet or my data?</h2>
-    <p>No. The app does not even ask for internet access. Your settings and mixes stay on your phone. See the <a href="https://hushhour.zanoski.com/privacy">privacy policy</a>.</p>
+    <p>No. The app does not even ask for internet access. Your settings and mixes stay on your phone. See the <a href="https://privacy.html">privacy policy</a>.</p>
 
     <h2>Is it safe in a baby's room?</h2>
     <p>Keep the phone across the room, not in or by the cot, keep the level low, and use the timer.</p>
@@ -265,3 +264,9 @@ page("report.html", "Report a bug", "How to report a Hush Hour bug or ask for a 
     <p>Prefer not to use GitHub? Write to <span class="mail">support@zanoski.com</span> (<a href="mailto:support@zanoski.com">write an email</a>).</p>
     </div>
 """)
+
+# Legal text and the changelog moved here from hushhour.zanoski.com (2026-12-07); the bodies live in src/.
+SRC = Path(__file__).parent / "src"
+page("privacy.html", "Privacy policy", "Hush Hour keeps your settings and mixes on your phone and sends nothing anywhere.", "\n    " + (SRC / "privacy.html").read_text().replace("<div class=\"doc\">", "<div class=\"doc\">", 1))
+page("terms.html", "Terms and conditions", "The terms for using White Noise &amp; Sleep: Hush Hour.", "\n    " + (SRC / "terms.html").read_text())
+page("changelog.html", "What is new", "Every version of Hush Hour, newest first.", "\n    " + (SRC / "changelog.html").read_text())
