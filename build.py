@@ -177,6 +177,9 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
         <h2>Settings</h2>
         <p>Settings is the last item in the bar. It is a page of cards. Each row shows what is set now. A row with an arrow opens its own small page. The arrow at the top left of that page takes you back.</p>
         <p>The widget and About have pages of their own. Privacy, Help and About are at the end.</p>
+        <p><strong>New in 1.20:</strong> A system restart no longer counts as an app crash. Your setup stays as it is.</p>
+        <p><strong>New in 1.19:</strong> Results show right on the page, with no pop up messages. More apps lists all our apps.</p>
+        <p><strong>New in 1.18:</strong> Settings choices open in a drawer, so pages are shorter.</p>
         <p><strong>New in 1.17:</strong> Language names now fit. They do not break inside a word.</p>
         <p><strong>New in 1.14:</strong> Text sizes are simpler and easier to read.</p>
         <p><strong>New in 1.13:</strong> Page titles are smaller. More of each page fits on the screen.</p>
