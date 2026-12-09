@@ -236,7 +236,7 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <p>Each sound is a loop of 2 to 4 minutes. The loop joins without a seam. It starts at a new point every time. Its level drifts a little. So the sound is never the same twice. If you hear a click or a jump in one sound, report it with the name of the sound.</p>
 
     <h2>Does it use the internet or my data?</h2>
-    <p>No. The app does not ask for internet access. Your settings and mixes stay on your phone. See the <a href="https://privacy.html">privacy policy</a>.</p>
+    <p>No. The app does not ask for internet access. Your settings and mixes stay on your phone. See the <a href="privacy.html">privacy policy</a>.</p>
 
     <h2>Is it safe in a baby's room?</h2>
     <p>Keep the phone across the room. Do not put it in the cot or by the cot. Keep the level low. Use the timer.</p>
