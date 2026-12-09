@@ -22,7 +22,7 @@ This repo is the public home for Hush Hour users. It has the user guide, bug rep
 ## Quick start
 
 1. Install Hush Hour from Google Play. It runs on Android 10 or newer.
-2. Press play under the dial on Sounds. Soft rain on the roof starts. It fades out after 45 minutes.
+2. Press play under the dial on Sounds. Soft rain on the roof starts. The sound fades out after 45 minutes.
 3. Scroll down. Tap the sound tiles to mix up to eight sounds. Each sound has its own slider.
 4. Pick a timer chip, or All night.
 5. Save the mix on Mixes, in the bar at the foot. Or start from one of nine ready made mixes.
