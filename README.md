@@ -34,6 +34,8 @@ This repo is the public home for Hush Hour users. It has the user guide, bug rep
 | --- | --- |
 | [Guide](https://zanoshky.github.io/hush-hour-app/guide.html) | Sounds and Mixes, the timer, More, the widget and Settings |
 | [Questions](https://zanoshky.github.io/hush-hour-app/faq.html) | Answers and fixes for common problems |
+| [Cookbook](https://zanoshky.github.io/hush-hour-app/cookbook.html) | Short recipes, a few taps each |
+| [Runbook](https://zanoshky.github.io/hush-hour-app/runbook.html) | When something goes wrong: the sign, the cause, the fix |
 | [Report a bug](https://zanoshky.github.io/hush-hour-app/report.html) | What to put in a good report |
 
 The guide pages are plain HTML in [docs](docs). Run `python3 build.py` to build them.

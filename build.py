@@ -10,7 +10,7 @@ from pathlib import Path
 D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/hush-hour-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.hushhour&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dhush-hour-2026-11"
-NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("changelog.html", "What's new"), ("report.html", "Report a bug")]
+NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("changelog.html", "What's new"), ("report.html", "Report a bug")]
 
 CSS = "\n".join((D / f).read_text() for f in ("tokens.css", "style.css"))
 CSS = re.sub(r"/\*.*?\*/", "", CSS, flags=re.S)
@@ -32,7 +32,7 @@ def page(name, title, desc, body):
             raise SystemExit(f"{name}: dash {bad!r} in copy")
     nav = "".join(f'<a class="hide-s" href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in NAV)
     foot = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in
-                   [("index.html", "Home"), ("guide.html", "User guide"), ("faq.html", "Questions"), ("changelog.html", "What's new"),
+                   [("index.html", "Home"), ("guide.html", "User guide"), ("faq.html", "Questions"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("changelog.html", "What's new"),
                     ("report.html", "Report a bug"), ("privacy.html", "Privacy"), ("terms.html", "Terms")])
     html = f"""<!doctype html>
 <html lang="en">
@@ -77,14 +77,20 @@ def page(name, title, desc, body):
     print(name)
 
 
-page("index.html", "Home", "The user guide for Hush Hour, the white noise and sleep sound app for Android.", f"""
+page("index.html", "Home", "The user guide for Hush Hour, the white noise and sleep sound app for Android. Latest version 1.22.", f"""
     <p class="lbl">User guide</p>
     <h1>Hush Hour</h1>
     <p class="lede">Hush Hour plays real recordings of rain, sea, stream, forest, wind, crickets and fire. It also plays white, pink and brown noise. Mix the sounds your way.</p>
     <p class="lede">A sleep timer fades the sound out. Pay once. No ads. It works offline.</p>
     <div class="keys">
       <a class="key filled" href="guide.html">Read the guide</a>
+      <a class="key tonal" href="cookbook.html">Cookbook</a>
       <a class="key tonal" href="report.html">Report a bug or ask for a feature</a>
+    </div>
+    <div class="doc plate" style="margin-top:28px;padding:18px 22px">
+      <h2 class="h3">Version and status</h2>
+      <p>The latest version is <strong>1.22 (build 44)</strong>. It is on Google Play now, for everyone. Nothing in this guide is "in the next update".</p>
+      <p>Hush Hour is in maintenance. We ship only the updates that Android or Google Play require. No new features are planned. We still read bug reports. <a href="changelog.html">What's new</a> lists every version.</p>
     </div>
     <ul class="shots">
       <li>{shot("home-playing.jpg", "Sounds when a sound plays. The screen shows the time, the sleep timer dial with 45 minutes left and Silent by 11:15 PM, the pause key, the mix name and the timer chips. The bar at the foot has Sounds, Mixes and Settings.", "Sounds", "The dial, play and the timer.", lazy=False)}</li>
@@ -102,7 +108,7 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
       <div class="doc">
         <h2>Start in one tap</h2>
         <p>Hush Hour opens on Sounds. Press the round play key under the dial. The first time, soft rain on the roof plays.</p>
-        <p>The dial shows the state: Ready, Time left, Fading out or All night. It shows the time that remains. It shows the clock time when the sound goes silent. The line under the dial names the sound that plays.</p>
+        <p>The dial shows the state: Ready, Playing, Time left, Fading out or All night. It shows the time that remains. It shows the clock time when the sound goes silent. The line under the dial names the sound that plays.</p>
 
         <h2>Three sections in the bar</h2>
         <p>The bar at the foot of the screen has three sections: Sounds, Mixes and Settings. A blue pill shows the section that is open. Tap another section to switch. The section opens at its top. Tap the open section to scroll back to its top. On Mixes or Settings, Back takes you to Sounds.</p>
@@ -177,6 +183,10 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
           <li>Touch and hold your home screen, pick Widgets, then pick Hush Hour.</li>
         </ul>
         <p>The widget shows the mix. One tap on the widget plays or pauses the mix. Tap its words to open the app.</p>
+
+        <h2>Updates</h2>
+        <p>Google Play can offer a new version while you use the app. Hush Hour then shows a note, A new version of Hush Hour is ready, with a Restart key. The note shows only while no sound plays. Restart does nothing while a sound plays. Your mixes and settings stay as they are.</p>
+        <p>The morning after a sleep timer ran to its end, Google Play may ask you for a review. Hush Hour never asks at night or while a sound plays.</p>
       </div>
       {shot("dim.jpg", "The dimmed screen is black. It shows only the time in dim grey.", "Dimmed", "Only the time, in dim grey.")}
     </div>
@@ -185,7 +195,8 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
       <div class="doc">
         <h2>Settings</h2>
         <p>Settings is the last item in the bar. It is a page of cards. Each row shows the choice that you set now. A row with an arrow opens its own small page. The arrow at the top left of that page takes you back.</p>
-        <p>The widget and About have pages of their own. Privacy, Help and About are at the end.</p>
+        <p>The groups, from the top: Look, Sleep and sound, More apps, Privacy, Help and About. The Look row and the Sleep timer row open a drawer from the foot of the screen. The other rows open a page.</p>
+        <p><strong>Version 1.22 (build 44) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
         <p><strong>New in 1.22:</strong> Icons and marks stay readable in dark mode on every phone.</p>
         <p><strong>New in 1.21:</strong> More apps is one row in Settings. It opens the list of our apps on its own page.</p>
         <p><strong>New in 1.20:</strong> A system restart no longer counts as an app crash. Your setup stays as it is.</p>
@@ -196,14 +207,15 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
         <p><strong>New in 1.13:</strong> Page titles are smaller. More of each page fits on the screen.</p>
         <p><strong>New in 1.12:</strong> Settings is tidier. About and widgets have pages of their own. Privacy, Help and About are at the end.</p>
         <dl class="rows plate">
-          <div><dt>Look</dt><dd>Choose Follow the phone (Light by day, Dark at night), Light, Dark or Black. Black is true black for OLED screens and dark rooms. Hush Hour starts in Dark.</dd></div>
-          <div><dt>Sleep timer</dt><dd>The time of the fade at the end: 5 minutes, 10 minutes (gentle) or 20 minutes (very slow). This row also says why the sound fades.</dd></div>
-          <div><dt>Sound</dt><dd>Rare moments on or off. Keep it quiet, a soft ceiling on loudness. Pause when the headphones come out. Play along with other apps.</dd></div>
-          <div><dt>Language</dt><dd>Pick the language of the app from the list, or choose Follow the phone. The choice is for Hush Hour only. The phone stays as it is.</dd></div>
+          <div><dt>Look</dt><dd>Opens a drawer. Choose Follow the phone (Light by day, Dark at night), Light, Dark or Black. Black is true black for OLED screens and dark rooms. A new install follows the phone. If you updated from an old version that never saved a look, Hush Hour stays in Dark until you pick one.</dd></div>
+          <div><dt>Sleep timer</dt><dd>Opens a drawer. Pick the time of the fade at the end: 5 minutes, 10 minutes, gentle (the default) or 20 minutes, very slow. The drawer also says why the sound fades.</dd></div>
+          <div><dt>Sound</dt><dd>Four switches: Rare moments, Keep it quiet (a soft ceiling on loudness), Pause when headphones come out and Play along with other apps. A note, Good to know, asks you to keep the phone a little away from your head.</dd></div>
+          <div><dt>Language</dt><dd>It is in the Look group. Pick the language of the app from the list, or choose Follow the phone. The choice is for Hush Hour only. The phone stays as it is. The same choice is in Android settings, Apps, Hush Hour, Language.</dd></div>
           <div><dt>Widget</dt><dd>Opens a page where you add the widget. The widget plays and pauses the sound from your home screen.</dd></div>
-          <div><dt>Privacy</dt><dd>Shows the promises as red ban chips. Shows every permission that the app holds, and why. Shows the privacy policy in full.</dd></div>
-          <div><dt>Help and feedback</dt><dd>This guide, the report page, a note that Hush Hour is for rest and not for medical care, and the credits. The credits say where the recordings and the fonts come from.</dd></div>
-          <div><dt>About</dt><dd>The last row. It opens a page with the version. The page also says where the app keeps your mixes and settings.</dd></div>
+          <div><dt>More apps</dt><dd>Opens a page with the other apps by Zanoshky.</dd></div>
+          <div><dt>Privacy</dt><dd>Shows the promises as red ban chips. Shows every permission that the app holds, and why.</dd></div>
+          <div><dt>Help</dt><dd>Three rows that open in your browser: User guide, Report a bug or ask for a feature, and Privacy policy.</dd></div>
+          <div><dt>About Hush Hour</dt><dd>The last row. It shows the version. It opens a page with Your data and Credits. Your data says where the app keeps your mixes and settings. It also says that Hush Hour is for rest and not for medical care. Credits say where the recordings and the fonts come from.</dd></div>
         </dl>
       </div>
       {shot("privacy.jpg", "Privacy in Settings shows red ban chips: No ads, No tracking, No analytics, No crash reports, No error reports, No account, No AI and No internet. Play in the background, Keep the phone awake and Internet denied by design follow. Each has its reason.", "Privacy", "Every promise and permission, once.")}
@@ -221,6 +233,9 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <p class="lbl">Questions</p>
     <h1>Questions and fixes</h1>
 
+    <h2>Which version is the latest? Is the app still updated?</h2>
+    <p>The latest version is 1.22 (build 44). It is on Google Play now. No newer version waits for release. Hush Hour is in maintenance: we ship only the updates that Android or Google Play require, and no new features are planned. <a href="changelog.html">What's new</a> lists every version. For a fix, see the <a href="runbook.html">runbook</a>. For short how to steps, see the <a href="cookbook.html">cookbook</a>.</p>
+
     <h2>The sound stops after a while</h2>
     <p>First check the timer chips on Sounds. The default is 45 minutes. Pick All night to keep the sound on.</p>
     <p>If the sound stops before the timer ends, your phone can close apps to save battery. Open Android settings, Apps, Hush Hour, Battery, and choose Unrestricted. Some phones (Xiaomi, Huawei, Samsung) have their own extra battery lists. <a href="https://dontkillmyapp.com">dontkillmyapp.com</a> shows the steps for each phone.</p>
@@ -236,6 +251,12 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
 
     <h2>Can I hear the loop?</h2>
     <p>Each sound is a loop of 2 to 4 minutes. The loop joins without a seam. It starts at a new point every time. Its level drifts a little. So the sound is never the same twice. If you hear a click or a jump in one sound, report it with the name of the sound.</p>
+
+    <h2>Do I pay again, or for extras?</h2>
+    <p>No. You pay once, on Google Play, when you get the app. There is no subscription and there are no in app purchases. There is no Pro version. There are no ads.</p>
+
+    <h2>How do I change the language?</h2>
+    <p>Open Settings, Language. Tap a language, or tap Follow the phone. You can also use Android settings, Apps, Hush Hour, Language.</p>
 
     <h2>Does it use the internet or my data?</h2>
     <p>No. The app does not ask for internet access. Your settings and mixes stay on your phone. See the <a href="privacy.html">privacy policy</a>.</p>
@@ -271,7 +292,7 @@ page("report.html", "Report a bug", "How to report a Hush Hour bug or ask for a 
 
     <h2>What helps</h2>
     <dl class="rows plate">
-      <div><dt>App version</dt><dd>Open Settings, About (the last row). Or open Android settings, Apps, Hush Hour.</dd></div>
+      <div><dt>App version</dt><dd>Open Settings. The last row, About Hush Hour, shows the version. Or open Android settings, Apps, Hush Hour.</dd></div>
       <div><dt>Phone model and Android version</dt><dd>Open Android settings, About phone.</dd></div>
       <div><dt>Which screen or sound</dt><dd>Sounds, a sound by name, the timer, Your mix, Mixes, More, Settings, the notification or the widget.</dd></div>
       <div><dt>Steps</dt><dd>Say what you did. Write one step on each line. Then we can do the same.</dd></div>
@@ -282,6 +303,234 @@ page("report.html", "Report a bug", "How to report a Hush Hour bug or ask for a 
 
     <h2>Other ways</h2>
     <p>If you do not want to use GitHub, write to <span class="mail">support@zanoski.com</span> (<a href="mailto:support@zanoski.com">write an email</a>).</p>
+    </div>
+""")
+
+page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few taps. Every name is the name in the app.", """
+    <div class="doc">
+    <p class="lbl">Cookbook</p>
+    <h1>Cookbook</h1>
+    <p class="lede">Short recipes for Hush Hour 1.22. Each takes a few taps. Names in bold are the names that you see in the app.</p>
+
+    <h2>Play a sound and sleep</h2>
+    <ol>
+      <li>Open Hush Hour. You are on <strong>Sounds</strong>.</li>
+      <li>Press the round <strong>Play</strong> key under the dial. Soft rain on the roof plays.</li>
+      <li>Check the timer chips. The default is <strong>45 min</strong>.</li>
+    </ol>
+    <p>The sound fades out near the end of the timer. The dial shows <strong>Silent by</strong> and the clock time.</p>
+
+    <h2>Build your own mix</h2>
+    <ol>
+      <li>On <strong>Sounds</strong>, scroll to the sound tiles. Tap a tile to add the sound. A lit tile is in the mix.</li>
+      <li>Under <strong>Your mix</strong>, move the slider of each sound. Move <strong>Overall level</strong> for the whole mix.</li>
+    </ol>
+    <p>A mix holds up to 8 sounds. At the limit, Hush Hour says to take one out first. Tap the cross by a sound to take it out.</p>
+
+    <h2>Save a mix</h2>
+    <ol>
+      <li>Add the sounds that you want on <strong>Sounds</strong>.</li>
+      <li>Tap <strong>Save this mix</strong> at the foot of <strong>Your mix</strong>. Or open <strong>Mixes</strong>.</li>
+      <li>In the box, type a name, such as Sunday rain. Tap <strong>Save</strong>.</li>
+    </ol>
+    <p>The mix shows under <strong>Yours</strong>. To delete it, tap the cross on its card.</p>
+
+    <h2>Start from a ready made mix</h2>
+    <ol>
+      <li>Open <strong>Mixes</strong>.</li>
+      <li>Under <strong>Ready made</strong>, tap a mix, such as <strong>Rainy cabin</strong> or <strong>Soft hush</strong>.</li>
+    </ol>
+    <p>The mix plays and you return to <strong>Sounds</strong>. The card says <strong>Playing now</strong>.</p>
+
+    <h2>Play all night, with no timer</h2>
+    <ol>
+      <li>On <strong>Sounds</strong>, tap the chip <strong>All night</strong>.</li>
+      <li>Press <strong>Play</strong>.</li>
+    </ol>
+    <p>The dial says <strong>All night</strong>. The sound plays until you stop it.</p>
+
+    <h2>Change how long the fade is</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>.</li>
+      <li>Tap <strong>Sleep timer</strong>. A drawer opens.</li>
+      <li>Pick <strong>5 minutes</strong>, <strong>10 minutes, gentle</strong> or <strong>20 minutes, very slow</strong>.</li>
+    </ol>
+
+    <h2>Dim the screen</h2>
+    <ol>
+      <li>Tap the moon at the top right. The label is <strong>Dim the screen</strong>.</li>
+      <li>To wake the screen, tap anywhere.</li>
+    </ol>
+
+    <h2>Keep the sound quiet, or allow full volume</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>, then <strong>Sound</strong>.</li>
+      <li>Switch <strong>Keep it quiet</strong> on or off.</li>
+    </ol>
+    <p>You can also tap the line under <strong>Overall level</strong> on <strong>Sounds</strong> to allow full volume.</p>
+
+    <h2>Turn off thunder, the owl and the log pops</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>, then <strong>Sound</strong>.</li>
+      <li>Switch <strong>Rare moments</strong> off.</li>
+    </ol>
+
+    <h2>Play under a podcast or an audiobook</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>, then <strong>Sound</strong>.</li>
+      <li>Switch <strong>Play along with other apps</strong> on.</li>
+    </ol>
+
+    <h2>Keep the sound when the headphones come out</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>, then <strong>Sound</strong>.</li>
+      <li>Switch <strong>Pause when headphones come out</strong> off.</li>
+    </ol>
+
+    <h2>Change the look</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>.</li>
+      <li>Tap <strong>Look</strong>. A drawer opens.</li>
+      <li>Pick <strong>Follow the phone</strong>, <strong>Light</strong>, <strong>Dark</strong> or <strong>Black</strong>.</li>
+    </ol>
+
+    <h2>Change the language</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>, then <strong>Language</strong>.</li>
+      <li>Tap a language, or tap <strong>Follow the phone</strong>.</li>
+    </ol>
+    <p>The choice is for Hush Hour only. The phone stays as it is.</p>
+
+    <h2>Add the widget</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>, then <strong>Widget</strong>.</li>
+      <li>Tap the widget card, then confirm on your home screen.</li>
+    </ol>
+    <p>If your launcher cannot add it from the app, the page shows the manual way: touch and hold your home screen, pick Widgets, then Hush Hour. A tap on the widget plays or pauses.</p>
+
+    <h2>Check what the app can do on your phone</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>, then <strong>Privacy</strong>.</li>
+      <li>Read <strong>Promises</strong> and <strong>Permissions</strong>.</li>
+    </ol>
+    <p>The page lists <strong>Play in the background</strong> and <strong>Keep the phone awake</strong>. It also says <strong>Internet: denied by design</strong>.</p>
+
+    <h2>Find the version and the credits</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>.</li>
+      <li>Tap the last row, <strong>About Hush Hour</strong>. The row shows the version.</li>
+    </ol>
+    <p>The page has <strong>Your data</strong> and <strong>Credits</strong>.</p>
+
+    <h2>Report a bug</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>. Under <strong>Help</strong>, tap <strong>Report a bug or ask for a feature</strong>.</li>
+      <li>Your browser opens the <a href="report.html">report page</a>. Follow the steps there.</li>
+    </ol>
+    </div>
+""")
+
+page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sign, the cause and the taps that fix it.", """
+    <div class="doc">
+    <p class="lbl">Runbook</p>
+    <h1>Runbook</h1>
+    <p class="lede">Something is wrong? Find the sign, read the cause and follow the taps. This page is for Hush Hour 1.22, the latest version on Google Play.</p>
+
+    <h2>The sound stops in the night</h2>
+    <dl class="rows plate">
+      <div><dt>Cause 1: the timer ended</dt><dd>The default timer is 45 minutes. The sound fades out near its end.</dd></div>
+      <div><dt>Fix 1</dt><dd>On <strong>Sounds</strong>, tap the chip <strong>All night</strong>, then press <strong>Play</strong>.</dd></div>
+      <div><dt>Cause 2: the phone closed the app to save battery</dt><dd>This is common on Xiaomi, Huawei and Samsung phones.</dd></div>
+      <div><dt>Fix 2</dt><dd>Open Android settings, Apps, Hush Hour, Battery. Choose Unrestricted. <a href="https://dontkillmyapp.com">dontkillmyapp.com</a> has the steps for each phone.</dd></div>
+    </dl>
+
+    <h2>The sound paused on its own</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>A call, an alarm or another app that plays sound pauses Hush Hour. Taking out the headphones also pauses it.</dd></div>
+      <div><dt>Fix</dt><dd>Press <strong>Play</strong> again. To keep the sound when the headphones come out, open <strong>Settings</strong>, <strong>Sound</strong> and switch <strong>Pause when headphones come out</strong> off.</dd></div>
+    </dl>
+
+    <h2>The sound stops when I play a podcast</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>Another app took the sound, and Hush Hour gave way.</dd></div>
+      <div><dt>Fix</dt><dd>Open <strong>Settings</strong>, <strong>Sound</strong>. Switch <strong>Play along with other apps</strong> on. Then press <strong>Play</strong>.</dd></div>
+    </dl>
+
+    <h2>It is too quiet or too loud</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd><strong>Keep it quiet</strong> holds the loudest part back. The levels may also be low.</dd></div>
+      <div><dt>Fix</dt><dd>Move <strong>Overall level</strong> and the sliders in <strong>Your mix</strong>. Use the volume keys of the phone. To allow full volume, open <strong>Settings</strong>, <strong>Sound</strong> and switch <strong>Keep it quiet</strong> off.</dd></div>
+    </dl>
+
+    <h2>A sound tile will not turn on</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>A mix holds up to 8 sounds. At the limit, Hush Hour says A mix holds up to 8 sounds. Take one out first.</dd></div>
+      <div><dt>Fix</dt><dd>Tap the cross by a sound in <strong>Your mix</strong>. Then tap the tile that you want.</dd></div>
+    </dl>
+
+    <h2>I cannot save a mix</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>No sound plays, or the name box is empty.</dd></div>
+      <div><dt>Fix</dt><dd>Add a sound on <strong>Sounds</strong> first. Open <strong>Mixes</strong>, type a name and tap <strong>Save</strong>.</dd></div>
+    </dl>
+
+    <h2>My saved mixes are gone</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>Mixes live on the phone, in the private storage of Hush Hour. Clearing the app data or removing the app removes them. A phone backup can bring them back when you restore it or move to a new phone.</dd></div>
+      <div><dt>Fix</dt><dd>Open <strong>Mixes</strong> and check <strong>Yours</strong>. If they are gone, save them again. Do not clear the app data in Android settings if you want to keep them.</dd></div>
+    </dl>
+
+    <h2>The widget is missing or does nothing</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>Some launchers cannot add a widget from an app. The widget also says Pick a sound in the app when no sound is chosen.</dd></div>
+      <div><dt>Fix</dt><dd>Open <strong>Settings</strong>, <strong>Widget</strong>. Or touch and hold your home screen, pick Widgets, then Hush Hour. Pick a sound in the app first.</dd></div>
+    </dl>
+
+    <h2>The screen stays bright or will not wake</h2>
+    <dl class="rows plate">
+      <div><dt>Fix</dt><dd>To dim, tap the moon (<strong>Dim the screen</strong>). To wake, tap anywhere. The screen shows only the time while dimmed.</dd></div>
+    </dl>
+
+    <h2>The app is in the wrong language</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>The app follows the phone. If the phone uses a language that Hush Hour does not have, the app shows English.</dd></div>
+      <div><dt>Fix</dt><dd>Open <strong>Settings</strong>, <strong>Language</strong> and tap the language that you want.</dd></div>
+    </dl>
+
+    <h2>The look is Dark and I want Light</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>You updated from an old version that never saved a look. Hush Hour stays in Dark until you pick one. A new install follows the phone.</dd></div>
+      <div><dt>Fix</dt><dd>Open <strong>Settings</strong>, <strong>Look</strong>. Pick <strong>Follow the phone</strong> or <strong>Light</strong>.</dd></div>
+    </dl>
+
+    <h2>A note asks me to restart</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>Google Play has a new version. The note A new version of Hush Hour is ready shows only while no sound plays.</dd></div>
+      <div><dt>Fix</dt><dd>Stop the sound. Tap <strong>Restart</strong>. Your mixes and settings stay.</dd></div>
+    </dl>
+
+    <h2>The app will not install, or it is missing from Play</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>Hush Hour needs Android 10 or newer. It supports phones and tablets only, not Android TV.</dd></div>
+      <div><dt>Fix</dt><dd>Check the Android version in Android settings, About phone. Search for Hush Hour by its Play title, White Noise &amp; Sleep: Hush Hour.</dd></div>
+    </dl>
+
+    <h2>Purchase and refund</h2>
+    <dl class="rows plate">
+      <div><dt>What you pay</dt><dd>One payment on Google Play, when you get the app. There is no subscription, no in app purchase and no Pro version.</dd></div>
+      <div><dt>I bought it on another phone</dt><dd>Sign in to the same Google account in Google Play. Install Hush Hour again. You do not pay again.</dd></div>
+      <div><dt>I want a refund</dt><dd>Google Play handles refunds under its own rules. Ask Google Play first. If you are not sure what to do, write to <span class="mail">support@zanoski.com</span> (<a href="mailto:support@zanoski.com">write an email</a>).</dd></div>
+    </dl>
+
+    <h2>I hear a click or a jump in one sound</h2>
+    <dl class="rows plate">
+      <div><dt>Fix</dt><dd>Report it with the name of the sound and your phone model. Use the <a href="report.html">report page</a>. Turning that sound off in <strong>Your mix</strong> stops it for now.</dd></div>
+    </dl>
+
+    <h2>The app crashes or looks wrong</h2>
+    <dl class="rows plate">
+      <div><dt>Fix</dt><dd>Check that you have the latest version, 1.22 (build 44), in Google Play. Restart the phone. If it still fails, <a href="report.html">report a bug</a> with the version, the phone model, the Android version and the steps.</dd></div>
+    </dl>
     </div>
 """)
 

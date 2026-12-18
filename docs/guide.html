@@ -292,7 +292,7 @@ footer .lic { flex-basis: 100%; font-size: .9375rem; }
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34"><span>Hush Hour</span></a>
-    <nav aria-label="Guide pages"><a class="hide-s" href="index.html">Home</a><a class="hide-s" href="guide.html" aria-current="page">Guide</a><a class="hide-s" href="faq.html">Questions</a><a class="hide-s" href="changelog.html">What's new</a><a class="hide-s" href="report.html">Report a bug</a><a class="key" href="https://play.google.com/store/apps/details?id=com.zanoshky.hushhour&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dhush-hour-2026-11">Get the app</a></nav>
+    <nav aria-label="Guide pages"><a class="hide-s" href="index.html">Home</a><a class="hide-s" href="guide.html" aria-current="page">Guide</a><a class="hide-s" href="faq.html">Questions</a><a class="hide-s" href="cookbook.html">Cookbook</a><a class="hide-s" href="runbook.html">Runbook</a><a class="hide-s" href="changelog.html">What's new</a><a class="hide-s" href="report.html">Report a bug</a><a class="key" href="https://play.google.com/store/apps/details?id=com.zanoshky.hushhour&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dhush-hour-2026-11">Get the app</a></nav>
   </div>
 </header>
 <main id="main" class="page">
@@ -305,7 +305,7 @@ footer .lic { flex-basis: 100%; font-size: .9375rem; }
       <div class="doc">
         <h2>Start in one tap</h2>
         <p>Hush Hour opens on Sounds. Press the round play key under the dial. The first time, soft rain on the roof plays.</p>
-        <p>The dial shows the state: Ready, Time left, Fading out or All night. It shows the time that remains. It shows the clock time when the sound goes silent. The line under the dial names the sound that plays.</p>
+        <p>The dial shows the state: Ready, Playing, Time left, Fading out or All night. It shows the time that remains. It shows the clock time when the sound goes silent. The line under the dial names the sound that plays.</p>
 
         <h2>Three sections in the bar</h2>
         <p>The bar at the foot of the screen has three sections: Sounds, Mixes and Settings. A blue pill shows the section that is open. Tap another section to switch. The section opens at its top. Tap the open section to scroll back to its top. On Mixes or Settings, Back takes you to Sounds.</p>
@@ -380,6 +380,10 @@ footer .lic { flex-basis: 100%; font-size: .9375rem; }
           <li>Touch and hold your home screen, pick Widgets, then pick Hush Hour.</li>
         </ul>
         <p>The widget shows the mix. One tap on the widget plays or pauses the mix. Tap its words to open the app.</p>
+
+        <h2>Updates</h2>
+        <p>Google Play can offer a new version while you use the app. Hush Hour then shows a note, A new version of Hush Hour is ready, with a Restart key. The note shows only while no sound plays. Restart does nothing while a sound plays. Your mixes and settings stay as they are.</p>
+        <p>The morning after a sleep timer ran to its end, Google Play may ask you for a review. Hush Hour never asks at night or while a sound plays.</p>
       </div>
       <figure><img src="img/dim.jpg" srcset="img/dim-300.webp 300w, img/dim-540.webp 540w" sizes="(min-width: 840px) 260px, 45vw" alt="The dimmed screen is black. It shows only the time in dim grey." width="540" height="1200" loading="lazy" decoding="async"><figcaption>Dimmed<span>Only the time, in dim grey.</span></figcaption></figure>
     </div>
@@ -388,7 +392,8 @@ footer .lic { flex-basis: 100%; font-size: .9375rem; }
       <div class="doc">
         <h2>Settings</h2>
         <p>Settings is the last item in the bar. It is a page of cards. Each row shows the choice that you set now. A row with an arrow opens its own small page. The arrow at the top left of that page takes you back.</p>
-        <p>The widget and About have pages of their own. Privacy, Help and About are at the end.</p>
+        <p>The groups, from the top: Look, Sleep and sound, More apps, Privacy, Help and About. The Look row and the Sleep timer row open a drawer from the foot of the screen. The other rows open a page.</p>
+        <p><strong>Version 1.22 (build 44) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
         <p><strong>New in 1.22:</strong> Icons and marks stay readable in dark mode on every phone.</p>
         <p><strong>New in 1.21:</strong> More apps is one row in Settings. It opens the list of our apps on its own page.</p>
         <p><strong>New in 1.20:</strong> A system restart no longer counts as an app crash. Your setup stays as it is.</p>
@@ -399,14 +404,15 @@ footer .lic { flex-basis: 100%; font-size: .9375rem; }
         <p><strong>New in 1.13:</strong> Page titles are smaller. More of each page fits on the screen.</p>
         <p><strong>New in 1.12:</strong> Settings is tidier. About and widgets have pages of their own. Privacy, Help and About are at the end.</p>
         <dl class="rows plate">
-          <div><dt>Look</dt><dd>Choose Follow the phone (Light by day, Dark at night), Light, Dark or Black. Black is true black for OLED screens and dark rooms. Hush Hour starts in Dark.</dd></div>
-          <div><dt>Sleep timer</dt><dd>The time of the fade at the end: 5 minutes, 10 minutes (gentle) or 20 minutes (very slow). This row also says why the sound fades.</dd></div>
-          <div><dt>Sound</dt><dd>Rare moments on or off. Keep it quiet, a soft ceiling on loudness. Pause when the headphones come out. Play along with other apps.</dd></div>
-          <div><dt>Language</dt><dd>Pick the language of the app from the list, or choose Follow the phone. The choice is for Hush Hour only. The phone stays as it is.</dd></div>
+          <div><dt>Look</dt><dd>Opens a drawer. Choose Follow the phone (Light by day, Dark at night), Light, Dark or Black. Black is true black for OLED screens and dark rooms. A new install follows the phone. If you updated from an old version that never saved a look, Hush Hour stays in Dark until you pick one.</dd></div>
+          <div><dt>Sleep timer</dt><dd>Opens a drawer. Pick the time of the fade at the end: 5 minutes, 10 minutes, gentle (the default) or 20 minutes, very slow. The drawer also says why the sound fades.</dd></div>
+          <div><dt>Sound</dt><dd>Four switches: Rare moments, Keep it quiet (a soft ceiling on loudness), Pause when headphones come out and Play along with other apps. A note, Good to know, asks you to keep the phone a little away from your head.</dd></div>
+          <div><dt>Language</dt><dd>It is in the Look group. Pick the language of the app from the list, or choose Follow the phone. The choice is for Hush Hour only. The phone stays as it is. The same choice is in Android settings, Apps, Hush Hour, Language.</dd></div>
           <div><dt>Widget</dt><dd>Opens a page where you add the widget. The widget plays and pauses the sound from your home screen.</dd></div>
-          <div><dt>Privacy</dt><dd>Shows the promises as red ban chips. Shows every permission that the app holds, and why. Shows the privacy policy in full.</dd></div>
-          <div><dt>Help and feedback</dt><dd>This guide, the report page, a note that Hush Hour is for rest and not for medical care, and the credits. The credits say where the recordings and the fonts come from.</dd></div>
-          <div><dt>About</dt><dd>The last row. It opens a page with the version. The page also says where the app keeps your mixes and settings.</dd></div>
+          <div><dt>More apps</dt><dd>Opens a page with the other apps by Zanoshky.</dd></div>
+          <div><dt>Privacy</dt><dd>Shows the promises as red ban chips. Shows every permission that the app holds, and why.</dd></div>
+          <div><dt>Help</dt><dd>Three rows that open in your browser: User guide, Report a bug or ask for a feature, and Privacy policy.</dd></div>
+          <div><dt>About Hush Hour</dt><dd>The last row. It shows the version. It opens a page with Your data and Credits. Your data says where the app keeps your mixes and settings. It also says that Hush Hour is for rest and not for medical care. Credits say where the recordings and the fonts come from.</dd></div>
         </dl>
       </div>
       <figure><img src="img/privacy.jpg" srcset="img/privacy-300.webp 300w, img/privacy-540.webp 540w" sizes="(min-width: 840px) 260px, 45vw" alt="Privacy in Settings shows red ban chips: No ads, No tracking, No analytics, No crash reports, No error reports, No account, No AI and No internet. Play in the background, Keep the phone awake and Internet denied by design follow. Each has its reason." width="540" height="1200" loading="lazy" decoding="async"><figcaption>Privacy<span>Every promise and permission, once.</span></figcaption></figure>
@@ -423,7 +429,7 @@ footer .lic { flex-basis: 100%; font-size: .9375rem; }
 <footer>
   <div class="wrap">
     <span>Hush Hour by <a href="https://zanoski.com">Marko Zanoski</a></span>
-    <nav aria-label="Footer"><a href="index.html">Home</a><a href="guide.html" aria-current="page">User guide</a><a href="faq.html">Questions</a><a href="changelog.html">What's new</a><a href="report.html">Report a bug</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="guide.html" aria-current="page">User guide</a><a href="faq.html">Questions</a><a href="cookbook.html">Cookbook</a><a href="runbook.html">Runbook</a><a href="changelog.html">What's new</a><a href="report.html">Report a bug</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
     <p class="lic">The guide text and images use the CC BY 4.0 license. The Hush Hour app itself is proprietary.</p>
   </div>
 </footer>
