@@ -89,7 +89,7 @@ page("index.html", "Home", "The user guide for Hush Hour, the white noise and sl
     </div>
     <div class="doc plate" style="margin-top:28px;padding:18px 22px">
       <h2 class="h3">Version and status</h2>
-      <p>The latest version is <strong>1.24 (build 46)</strong>. It is on Google Play now, for everyone. Nothing in this guide is "in the next update".</p>
+      <p>The latest version is <strong>1.25 (build 47)</strong>. It is on Google Play now, for everyone. Nothing in this guide is "in the next update".</p>
       <p>Hush Hour is free, with an optional Pro. We still read bug reports. <a href="changelog.html">What's new</a> lists every version.</p>
     </div>
     <ul class="shots">
@@ -196,7 +196,7 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
         <h2>Settings</h2>
         <p>Settings is the last item in the bar. It is a page of cards. Each row shows the choice that you set now. A row with an arrow opens its own small page. The arrow at the top left of that page takes you back.</p>
         <p>The groups, from the top: Look, Sleep and sound, More apps, Privacy, Help and About. The Look row and the Sleep timer row open a drawer from the foot of the screen. The other rows open a page.</p>
-        <p><strong>Version 1.24 (build 46) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
+        <p><strong>Version 1.25 (build 47) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
         <p><strong>New in 1.22:</strong> Icons and marks stay readable in dark mode on every phone.</p>
         <p><strong>New in 1.21:</strong> More apps is one row in Settings. It opens the list of our apps on its own page.</p>
         <p><strong>New in 1.20:</strong> A system restart no longer counts as an app crash. Your setup stays as it is.</p>
@@ -234,7 +234,7 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <h1>Questions and fixes</h1>
 
     <h2>Which version is the latest? Is the app still updated?</h2>
-    <p>The latest version is 1.24 (build 46). It is on Google Play now. No newer version waits for release. Hush Hour is free, with an optional Pro. <a href="changelog.html">What's new</a> lists every version. For a fix, see the <a href="runbook.html">runbook</a>. For short how to steps, see the <a href="cookbook.html">cookbook</a>.</p>
+    <p>The latest version is 1.25 (build 47). It is on Google Play now. No newer version waits for release. Hush Hour is free, with an optional Pro. <a href="changelog.html">What's new</a> lists every version. For a fix, see the <a href="runbook.html">runbook</a>. For short how to steps, see the <a href="cookbook.html">cookbook</a>.</p>
 
     <h2>The sound stops after a while</h2>
     <p>First check the timer chips on Sounds. The default is 45 minutes. Pick All night to keep the sound on.</p>
@@ -259,7 +259,7 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <p>Pro adds the other 11 sounds, mixes of up to 8 sounds and saving your own mixes. Pro is one payment on Google Play. There is no subscription and no account. A tile with a padlock opens Pro. You also find Pro in Settings.</p>
 
     <h2>I bought Hush Hour before it was free. Do I pay again?</h2>
-    <p>No. If you installed Hush Hour before 22 December 2026, every sound is yours on that phone with nothing to pay. Settings shows Included with your copy. If you install it again or move to a new phone, write to <span class="mail">support@zanoski.com</span> and we send you a code for Pro.</p>
+    <p>No. If you installed Hush Hour before 20 December 2026 at 20:00 Vienna time, every sound is yours on that phone with nothing to pay. Settings shows Included with your copy. If you install it again or move to a new phone, write to <span class="mail">support@zanoski.com</span> and we send you a code for Pro.</p>
 
     <h2>How do I change the language?</h2>
     <p>Open Settings, Language. Tap a language, or tap Follow the phone. You can also use Android settings, Apps, Hush Hour, Language.</p>
@@ -542,7 +542,7 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
 
     <h2>The app crashes or looks wrong</h2>
     <dl class="rows plate">
-      <div><dt>Fix</dt><dd>Check that you have the latest version, 1.24 (build 46), in Google Play. Restart the phone. If it still fails, <a href="report.html">report a bug</a> with the version, the phone model, the Android version and the steps.</dd></div>
+      <div><dt>Fix</dt><dd>Check that you have the latest version, 1.25 (build 47), in Google Play. Restart the phone. If it still fails, <a href="report.html">report a bug</a> with the version, the phone model, the Android version and the steps.</dd></div>
     </dl>
     </div>
 """)
