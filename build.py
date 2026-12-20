@@ -81,7 +81,7 @@ page("index.html", "Home", "The user guide for Hush Hour, the white noise and sl
     <p class="lbl">User guide</p>
     <h1>Hush Hour</h1>
     <p class="lede">Hush Hour plays real recordings of rain, sea, stream, forest, wind, crickets and fire. It also plays white, pink and brown noise. Mix the sounds your way.</p>
-    <p class="lede">A sleep timer fades the sound out. Pay once. No ads. It works offline.</p>
+    <p class="lede">A sleep timer fades the sound out. Free with six steady sounds, two at a time. Pro is one payment for all 17 sounds, up to 8 at once and saved mixes. No ads. It works offline.</p>
     <div class="keys">
       <a class="key filled" href="guide.html">Read the guide</a>
       <a class="key tonal" href="cookbook.html">Cookbook</a>
@@ -89,8 +89,8 @@ page("index.html", "Home", "The user guide for Hush Hour, the white noise and sl
     </div>
     <div class="doc plate" style="margin-top:28px;padding:18px 22px">
       <h2 class="h3">Version and status</h2>
-      <p>The latest version is <strong>1.22 (build 44)</strong>. It is on Google Play now, for everyone. Nothing in this guide is "in the next update".</p>
-      <p>Hush Hour is in maintenance. We ship only the updates that Android or Google Play require. No new features are planned. We still read bug reports. <a href="changelog.html">What's new</a> lists every version.</p>
+      <p>The latest version is <strong>1.24 (build 46)</strong>. It is on Google Play now, for everyone. Nothing in this guide is "in the next update".</p>
+      <p>Hush Hour is free, with an optional Pro. We still read bug reports. <a href="changelog.html">What's new</a> lists every version.</p>
     </div>
     <ul class="shots">
       <li>{shot("home-playing.jpg", "Sounds when a sound plays. The screen shows the time, the sleep timer dial with 45 minutes left and Silent by 11:15 PM, the pause key, the mix name and the timer chips. The bar at the foot has Sounds, Mixes and Settings.", "Sounds", "The dial, play and the timer.", lazy=False)}</li>
@@ -196,7 +196,7 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
         <h2>Settings</h2>
         <p>Settings is the last item in the bar. It is a page of cards. Each row shows the choice that you set now. A row with an arrow opens its own small page. The arrow at the top left of that page takes you back.</p>
         <p>The groups, from the top: Look, Sleep and sound, More apps, Privacy, Help and About. The Look row and the Sleep timer row open a drawer from the foot of the screen. The other rows open a page.</p>
-        <p><strong>Version 1.22 (build 44) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
+        <p><strong>Version 1.24 (build 46) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
         <p><strong>New in 1.22:</strong> Icons and marks stay readable in dark mode on every phone.</p>
         <p><strong>New in 1.21:</strong> More apps is one row in Settings. It opens the list of our apps on its own page.</p>
         <p><strong>New in 1.20:</strong> A system restart no longer counts as an app crash. Your setup stays as it is.</p>
@@ -234,7 +234,7 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <h1>Questions and fixes</h1>
 
     <h2>Which version is the latest? Is the app still updated?</h2>
-    <p>The latest version is 1.22 (build 44). It is on Google Play now. No newer version waits for release. Hush Hour is in maintenance: we ship only the updates that Android or Google Play require, and no new features are planned. <a href="changelog.html">What's new</a> lists every version. For a fix, see the <a href="runbook.html">runbook</a>. For short how to steps, see the <a href="cookbook.html">cookbook</a>.</p>
+    <p>The latest version is 1.24 (build 46). It is on Google Play now. No newer version waits for release. Hush Hour is free, with an optional Pro. <a href="changelog.html">What's new</a> lists every version. For a fix, see the <a href="runbook.html">runbook</a>. For short how to steps, see the <a href="cookbook.html">cookbook</a>.</p>
 
     <h2>The sound stops after a while</h2>
     <p>First check the timer chips on Sounds. The default is 45 minutes. Pick All night to keep the sound on.</p>
@@ -252,8 +252,14 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <h2>Can I hear the loop?</h2>
     <p>Each sound is a loop of 2 to 4 minutes. The loop joins without a seam. It starts at a new point every time. Its level drifts a little. So the sound is never the same twice. If you hear a click or a jump in one sound, report it with the name of the sound.</p>
 
-    <h2>Do I pay again, or for extras?</h2>
-    <p>No. You pay once, on Google Play, when you get the app. There is no subscription and there are no in app purchases. There is no Pro version. There are no ads.</p>
+    <h2>Is Hush Hour free?</h2>
+    <p>Yes. Rain, Ocean, Fan and white, pink and brown noise are free for good, two at a time, with the sleep timer, every look and the widget. There are no ads.</p>
+
+    <h2>What does Pro add?</h2>
+    <p>Pro adds the other 11 sounds, mixes of up to 8 sounds and saving your own mixes. Pro is one payment on Google Play. There is no subscription and no account. A tile with a padlock opens Pro. You also find Pro in Settings.</p>
+
+    <h2>I bought Hush Hour before it was free. Do I pay again?</h2>
+    <p>No. If you installed Hush Hour before 22 December 2026, every sound is yours on that phone with nothing to pay. Settings shows Included with your copy. If you install it again or move to a new phone, write to <span class="mail">support@zanoski.com</span> and we send you a code for Pro.</p>
 
     <h2>How do I change the language?</h2>
     <p>Open Settings, Language. Tap a language, or tap Follow the phone. You can also use Android settings, Apps, Hush Hour, Language.</p>
@@ -325,7 +331,7 @@ page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few
       <li>On <strong>Sounds</strong>, scroll to the sound tiles. Tap a tile to add the sound. A lit tile is in the mix.</li>
       <li>Under <strong>Your mix</strong>, move the slider of each sound. Move <strong>Overall level</strong> for the whole mix.</li>
     </ol>
-    <p>A mix holds up to 8 sounds. At the limit, Hush Hour says to take one out first. Tap the cross by a sound to take it out.</p>
+    <p>With Pro, a mix holds up to 8 sounds. At the limit, Hush Hour says to take one out first. Without Pro, a mix holds 2 sounds, and a third opens Pro. Tap the cross by a sound to take it out.</p>
 
     <h2>Save a mix</h2>
     <ol>
@@ -333,7 +339,14 @@ page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few
       <li>Tap <strong>Save this mix</strong> at the foot of <strong>Your mix</strong>. Or open <strong>Mixes</strong>.</li>
       <li>In the box, type a name, such as Sunday rain. Tap <strong>Save</strong>.</li>
     </ol>
-    <p>The mix shows under <strong>Yours</strong>. To delete it, tap the cross on its card.</p>
+    <p>The mix shows under <strong>Yours</strong>. To delete it, tap the cross on its card. Saving a mix is part of Pro.</p>
+
+    <h2>Get Pro</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>. Tap <strong>See what Pro adds</strong>.</li>
+      <li>Tap <strong>Get Pro</strong> and pay in the Google Play sheet.</li>
+    </ol>
+    <p>Every sound opens at once. A tile with a padlock opens the same sheet.</p>
 
     <h2>Start from a ready made mix</h2>
     <ol>
@@ -464,8 +477,8 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
 
     <h2>A sound tile will not turn on</h2>
     <dl class="rows plate">
-      <div><dt>Cause</dt><dd>A mix holds up to 8 sounds. At the limit, Hush Hour says A mix holds up to 8 sounds. Take one out first.</dd></div>
-      <div><dt>Fix</dt><dd>Tap the cross by a sound in <strong>Your mix</strong>. Then tap the tile that you want.</dd></div>
+      <div><dt>Cause</dt><dd>With Pro, a mix holds up to 8 sounds, and at the limit Hush Hour says A mix holds up to 8 sounds. Take one out first. Without Pro, a mix holds 2 sounds, and a tile with a padlock is part of Pro. Both open the Pro sheet instead.</dd></div>
+      <div><dt>Fix</dt><dd>Tap the cross by a sound in <strong>Your mix</strong>. Then tap the tile that you want. Or get Pro.</dd></div>
     </dl>
 
     <h2>I cannot save a mix</h2>
@@ -517,8 +530,8 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
 
     <h2>Purchase and refund</h2>
     <dl class="rows plate">
-      <div><dt>What you pay</dt><dd>One payment on Google Play, when you get the app. There is no subscription, no in app purchase and no Pro version.</dd></div>
-      <div><dt>I bought it on another phone</dt><dd>Sign in to the same Google account in Google Play. Install Hush Hour again. You do not pay again.</dd></div>
+      <div><dt>What you pay</dt><dd>Nothing for the app. Pro is one payment on Google Play. There is no subscription and no account.</dd></div>
+      <div><dt>I bought Pro on another phone</dt><dd>Sign in to the same Google account in Google Play. Install Hush Hour again. Open Settings, Pro and tap Restore purchase. You do not pay again. If you had Hush Hour before it was free, write to us for a code.</dd></div>
       <div><dt>I want a refund</dt><dd>Google Play handles refunds under its own rules. Ask Google Play first. If you are not sure what to do, write to <span class="mail">support@zanoski.com</span> (<a href="mailto:support@zanoski.com">write an email</a>).</dd></div>
     </dl>
 
@@ -529,7 +542,7 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
 
     <h2>The app crashes or looks wrong</h2>
     <dl class="rows plate">
-      <div><dt>Fix</dt><dd>Check that you have the latest version, 1.22 (build 44), in Google Play. Restart the phone. If it still fails, <a href="report.html">report a bug</a> with the version, the phone model, the Android version and the steps.</dd></div>
+      <div><dt>Fix</dt><dd>Check that you have the latest version, 1.24 (build 46), in Google Play. Restart the phone. If it still fails, <a href="report.html">report a bug</a> with the version, the phone model, the Android version and the steps.</dd></div>
     </dl>
     </div>
 """)
