@@ -4,12 +4,17 @@
 The look is the Zanoshky Standard, the same as the Hush Hour app. docs/tokens.css is a copy of the house
 tokens. Do not edit it here. docs/style.css has the own parts of the guide. The build puts both files in
 each page, so no stylesheet delays the first paint. Every screenshot in docs/img is a real capture of the app."""
+import json
 import re
 from pathlib import Path
 
 D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/hush-hour-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.hushhour&amp;referrer=utm_source%3Dguide%26utm_medium%3Ddocs%26utm_campaign%3Dhush-hour-2026-11"
+BASE = "https://zanoshky.github.io/hush-hour-app/"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.zanoshky.hushhour"
+OG_IMAGE = BASE + "img/home-playing.jpg"
+PAGES = []
 NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("changelog.html", "What's new"), ("report.html", "Report a bug")]
 
 CSS = "\n".join((D / f).read_text() for f in ("tokens.css", "style.css"))
@@ -26,7 +31,9 @@ def shot(img, alt, name, line, lazy=True):
             f'<figcaption>{name}<span>{line}</span></figcaption></figure>')
 
 
-def page(name, title, desc, body):
+def page(name, title, desc, body, full_title=None, jsonld=""):
+    full_title = full_title or f"{title} · Hush Hour user guide"
+    PAGES.append(name)
     for bad in ("\u2014", "\u2013", " - "):
         if bad in body:
             raise SystemExit(f"{name}: dash {bad!r} in copy")
@@ -39,12 +46,16 @@ def page(name, title, desc, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · Hush Hour user guide</title>
+<title>{full_title}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{BASE}{"" if name == "index.html" else name}">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="{title} · Hush Hour user guide">
+<meta property="og:title" content="{full_title}">
 <meta property="og:description" content="{desc}">
+<meta property="og:url" content="{BASE}{"" if name == "index.html" else name}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{OG_IMAGE}">{jsonld}
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/jetbrains-mono-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -77,9 +88,19 @@ def page(name, title, desc, body):
     print(name)
 
 
-page("index.html", "Home", "The user guide for Hush Hour, the white noise and sleep sound app for Android. Latest version 1.22.", f"""
+LD = """
+<script type="application/ld+json">""" + json.dumps({
+    "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Hush Hour",
+    "operatingSystem": "Android 10 or later", "applicationCategory": "LifestyleApplication",
+    "description": "A white noise and sleep sound app for Android with real recordings. Free, with an optional one time Pro. No ads. It works offline.",
+    "url": PLAY_URL,
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free. An optional one time Pro purchase unlocks more sounds."},
+    "publisher": {"@type": "Person", "name": "Marko Zanoški", "url": "https://zanoski.com"}}, ensure_ascii=False) + "</script>"
+
+page("index.html", "Home", "Hush Hour is a free white noise and sleep sound app for Android 10 and up. Real recordings, a sleep timer with fade, no ads, works offline.", f"""
     <p class="lbl">User guide</p>
     <h1>Hush Hour</h1>
+    <p class="lede">Hush Hour is a white noise and sleep sound app for Android 10 and up. It is for people who sleep, rest or read with steady sound. It is free, with an optional one time Pro. It has no ads and it works fully offline. <a href="{PLAY}">Get it on Google Play</a>.</p>
     <p class="lede">Hush Hour plays real recordings of rain, sea, stream, forest, wind, crickets and fire. It also plays white, pink and brown noise. Mix the sounds your way.</p>
     <p class="lede">A sleep timer fades the sound out. Free with six steady sounds, two at a time. Pro is one payment for all 17 sounds, up to 8 at once and saved mixes. No ads. It works offline.</p>
     <div class="keys">
@@ -98,7 +119,7 @@ page("index.html", "Home", "The user guide for Hush Hour, the white noise and sl
       <li>{shot("mixes.jpg", "Mixes. A box names and saves the mix that plays now. Your own mixes show next. Ready made mixes follow, such as Rainy cabin, Summer night and Campfire.", "Mixes", "Your mixes and nine ready made mixes.")}</li>
       <li>{shot("settings.jpg", "Settings shows cards of rows. The Look card is first. Sleep and sound has Sleep timer, Sound and Add the widget. App has Privacy and Help and feedback. Each row shows what is set now.", "Settings", "The last item in the bar.")}</li>
     </ul>
-""")
+""", full_title="Hush Hour: white noise and sleep sounds for Android", jsonld=LD)
 
 page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, the sleep timer, More, the dim screen and the widget.", f"""
     <p class="lbl">Guide</p>
@@ -316,7 +337,7 @@ page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few
     <div class="doc">
     <p class="lbl">Cookbook</p>
     <h1>Cookbook</h1>
-    <p class="lede">Short recipes for Hush Hour 1.22. Each takes a few taps. Names in bold are the names that you see in the app.</p>
+    <p class="lede">Short recipes for Hush Hour. Each takes a few taps. Names in bold are the names that you see in the app.</p>
 
     <h2>Play a sound and sleep</h2>
     <ol>
@@ -447,7 +468,7 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
     <div class="doc">
     <p class="lbl">Runbook</p>
     <h1>Runbook</h1>
-    <p class="lede">Something is wrong? Find the sign, read the cause and follow the taps. This page is for Hush Hour 1.22, the latest version on Google Play.</p>
+    <p class="lede">Something is wrong? Find the sign, read the cause and follow the taps. This page is for the latest version of Hush Hour on Google Play.</p>
 
     <h2>The sound stops in the night</h2>
     <dl class="rows plate">
@@ -552,3 +573,6 @@ SRC = Path(__file__).parent / "src"
 page("privacy.html", "Privacy policy", "Hush Hour keeps your settings and mixes on your phone and sends nothing anywhere.", "\n    " + (SRC / "privacy.html").read_text().replace("<div class=\"doc\">", "<div class=\"doc\">", 1))
 page("terms.html", "Terms and conditions", "The terms for using White Noise &amp; Sleep: Hush Hour.", "\n    " + (SRC / "terms.html").read_text())
 page("changelog.html", "What is new", "Every version of Hush Hour, newest first.", "\n    " + (SRC / "changelog.html").read_text())
+
+(D / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + "".join(f"  <url><loc>{BASE}{'' if n == 'index.html' else n}</loc></url>\n" for n in PAGES) + "</urlset>\n")
