@@ -110,14 +110,14 @@ page("index.html", "Home", "Hush Hour is a free white noise and sleep sound app 
     </div>
     <div class="doc plate" style="margin-top:28px;padding:18px 22px">
       <h2 class="h3">Version and status</h2>
-      <p>The latest version is <strong>1.25 (build 47)</strong>. It is on Google Play now, for everyone. Nothing in this guide is "in the next update".</p>
+      <p>The latest version is <strong>1.32 (build 54)</strong>. It is on Google Play now, for everyone. Nothing in this guide is "in the next update".</p>
       <p>Hush Hour is free, with an optional Pro. We still read bug reports. <a href="changelog.html">What's new</a> lists every version.</p>
     </div>
     <ul class="shots">
       <li>{shot("home-playing.jpg", "Sounds when a sound plays. The screen shows the time, the sleep timer dial with 45 minutes left and Silent by 11:15 PM, the pause key, the mix name and the timer chips. The bar at the foot has Sounds, Mixes and Settings.", "Sounds", "The dial, play and the timer.", lazy=False)}</li>
       <li>{shot("sounds.jpg", "The sound tiles on Sounds: Rain, Window, Roof, Tent, Downpour, Storm, Ocean, Stream, Forest, Wind, Crickets, Campfire, Fireplace, Fan, White noise and Pink noise. The five tiles in the mix are lit.", "The sounds", "Tap a tile to add it.")}</li>
       <li>{shot("mixes.jpg", "Mixes. A box names and saves the mix that plays now. Your own mixes show next. Ready made mixes follow, such as Rainy cabin, Summer night and Campfire.", "Mixes", "Your mixes and nine ready made mixes.")}</li>
-      <li>{shot("settings.jpg", "Settings shows cards of rows. The Look card is first. Sleep and sound has Sleep timer, Sound and Add the widget. App has Privacy and Help and feedback. Each row shows what is set now.", "Settings", "The last item in the bar.")}</li>
+      <li>{shot("settings.jpg", "Settings shows cards of rows. Look has Look and Language. Sleep and sound has How Hush Hour works, Sleep timer, Sound and Widget. Pro follows. Each row shows what is set now.", "Settings", "The last item in the bar.")}</li>
     </ul>
 """, full_title="Hush Hour: white noise and sleep sounds for Android", jsonld=LD)
 
@@ -128,8 +128,9 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
     <div class="with-shot">
       <div class="doc">
         <h2>Start in one tap</h2>
-        <p>Hush Hour opens on Sounds. Press the round play key under the dial. The first time, soft rain on the roof plays.</p>
+        <p>Hush Hour opens on Sounds. Press the round play key under the dial. The first time, soft rain plays. If you had Hush Hour before it was free and never changed the mix, it is rain on the roof.</p>
         <p>The dial shows the state: Ready, Playing, Time left, Fading out or All night. It shows the time that remains. It shows the clock time when the sound goes silent. The line under the dial names the sound that plays.</p>
+        <p>If you pause, the timer keeps its time. The dial shows the time that is left, and the notification says the same. Play carries on with it.</p>
 
         <h2>Three sections in the bar</h2>
         <p>The bar at the foot of the screen has three sections: Sounds, Mixes and Settings. A blue pill shows the section that is open. Tap another section to switch. The section opens at its top. Tap the open section to scroll back to its top. On Mixes or Settings, Back takes you to Sounds.</p>
@@ -141,7 +142,7 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
     <div class="with-shot">
       <div class="doc">
         <h2>Sounds</h2>
-        <p>Scroll down on Sounds to the sound tiles. Tap a tile to add its sound to the mix. Tap the tile again to take the sound out. A tile that plays is lit in moonlight. A bar along its foot shows its level. You can play up to eight sounds at once.</p>
+        <p>Scroll down on Sounds to the sound tiles. Tap a tile to add its sound to the mix. Tap the tile again to take the sound out. A tile that plays is lit in moonlight. A bar along its foot shows its level. Without Pro you can play two sounds at once. With Pro you can play up to eight. Rain, Ocean, Fan and white, pink and brown noise are free. The other tiles have a padlock and open Pro.</p>
         <dl class="rows plate">
           <div><dt>Rain</dt><dd>Rain on a yard, rain on the glass (Window), rain on the roof, rain on a tent and a mountain downpour. A storm has far thunder now and then.</dd></div>
           <div><dt>Water</dt><dd>Waves on the shore (Ocean). A river murmur (Stream).</dd></div>
@@ -158,7 +159,7 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
       <div class="doc">
         <h2>Your mix</h2>
         <p>Under the tiles, Your mix lists each sound that plays. Each sound has its own slider and a cross to take it out. The slider sets the level of that sound. Overall level sets the level of the whole mix. Keep the level low, soft enough that you can talk over it.</p>
-        <p>Save this mix is at the foot of the card. It takes you to Mixes with the name box ready.</p>
+        <p>Save this mix is at the foot of the card. It takes you to Mixes with the name box ready. Saving a mix is part of Pro.</p>
       </div>
       {shot("levels.jpg", "Your mix lists Roof, Campfire, Ocean, Crickets and Brown noise. Each sound has its level and a cross to take it out. Overall level and Save this mix follow.", "Your mix", "A slider for each sound.")}
     </div>
@@ -168,7 +169,7 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
         <h2>Mixes</h2>
         <p>At the top of Mixes, use Save what plays now. Type a name, such as Sunday rain, and tap Save. Your mixes show under Yours. Each mix has a cross to delete it.</p>
         <p>Under Ready made are nine mixes to start from: Rainy cabin, Summer night, Campfire, Storm at sea, Tent in the rain, Window seat, Shore at dawn, Deep focus and Soft hush.</p>
-        <p>Tap a mix to play it. Hush Hour plays the mix and takes you back to Sounds. The mix that plays says Playing now, in moonlight.</p>
+        <p>Tap a mix to play it. Hush Hour plays the mix and takes you back to Sounds. The mix that plays says Playing now, in moonlight. A mix with Pro sounds in it opens Pro when you do not have Pro.</p>
       </div>
       {shot("mixes.jpg", "Mixes. A box names and saves the mix that plays now. Yours has the line Mixes you save show here. Ready made follows: Rainy cabin, Summer night and Campfire.", "Mixes", "Save yours, or start from nine.")}
     </div>
@@ -176,7 +177,7 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
     <div class="with-shot">
       <div class="doc">
         <h2>The sleep timer</h2>
-        <p>The chips under the dial set the timer. The choices are 15 minutes, 30 minutes, 45 minutes (the default), 1 hour, 1 hour 30, 2 hours, 2 hours 30 and All night. The chosen chip is blue with a small tick. The timer starts when you press play.</p>
+        <p>The chips under the dial set the timer. The choices are 15 minutes, 30 minutes, 45 minutes (the default), 1 hour, 1 hour 30, 2 hours, 2 hours 30 and All night. The chosen chip is blue with a small tick. The timer starts when you press play. Tap the chip that is chosen again to start that time new.</p>
         <p>Near the end, the sound fades out slowly. The default fade is 10 minutes. To pick 5 or 20 minutes, open Settings, Sleep timer.</p>
         <p>Why a timer by default? Steady sound helps most while you fall asleep. One study found that noise on all night took some dream sleep. All night is there if you want it.</p>
 
@@ -193,8 +194,8 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
 
         <h2>With the screen off</h2>
         <p>Sound keeps playing when the screen is off. The notification and the lock screen show what plays, with pause and stop. A call or an alarm pauses the sound. The sound comes back after the call or the alarm.</p>
-        <p>If you take out the headphones, the sound pauses. The sound does not jump to the speaker. To turn this off, open Settings, Sound.</p>
-        <p>To play under a podcast or audiobook, turn on Play along with other apps.</p>
+        <p>If you take out the headphones, the sound pauses. The sound does not jump to the speaker. To turn this off, open Settings, Sound, and switch Pause if unplugged off.</p>
+        <p>To play under a podcast or audiobook, turn on Play with other apps. Both switches work at once, also while a sound plays.</p>
 
         <h2>The widget</h2>
         <p>To add the widget, use one of these ways:</p>
@@ -215,27 +216,30 @@ page("guide.html", "Guide", "How to use Hush Hour: Sounds, Mixes and Settings, t
     <div class="with-shot">
       <div class="doc">
         <h2>Settings</h2>
-        <p>Settings is the last item in the bar. It is a page of cards. Each row shows the choice that you set now. A row with an arrow opens its own small page. The arrow at the top left of that page takes you back.</p>
-        <p>The groups, from the top: Look, Sleep and sound, More apps, Privacy, Help and About. The Look row and the Sleep timer row open a drawer from the foot of the screen. The other rows open a page.</p>
-        <p><strong>Version 1.25 (build 47) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
+        <p>Settings is the last item in the bar. It is a page of cards. Each row shows the choice that you set now. A row with an arrow opens its own small page or a drawer. The arrow at the top left of a page takes you back.</p>
+        <p>The groups, from the top: Look, Sleep and sound, Pro, More apps, Privacy, Help and About. The Look row and the Sleep timer row open a drawer from the foot of the screen. The other rows open a page.</p>
+        <p><strong>Version 1.32 (build 54) is the latest. It is on Google Play now.</strong> Every item below is in that version. The list shows the last versions, newest first.</p>
+        <p><strong>New in 1.32:</strong> A new install starts with soft rain, so the first press on play makes sound. The dial and the notification show the same time after a pause. Pause if unplugged and Play with other apps work at once while a sound plays. The Pro page keeps its place when Google Play answers. One empty answer from Google Play no longer takes Pro away. A fix for the Language page on phones set to Portuguese (Brazil).</p>
+        <p><strong>New in 1.28 to 1.31:</strong> A new light look in clear blue and white. The sleep timer chips stand under the blue card. Settings rows have a title and one short line.</p>
+        <p><strong>New in 1.27:</strong> Share debug bundle, in Help. Credits are a list of bullets.</p>
+        <p><strong>New in 1.26:</strong> Settings has a question line that opens its answer. How Hush Hour works shows the timer and the fade in a moving picture. Look and the fade open a drawer with pictures.</p>
+        <p><strong>New in 1.23 to 1.25:</strong> Hush Hour is free, with six sounds, two at a time. Pro is one payment. Earlier installs keep every sound.</p>
         <p><strong>New in 1.22:</strong> Icons and marks stay readable in dark mode on every phone.</p>
         <p><strong>New in 1.21:</strong> More apps is one row in Settings. It opens the list of our apps on its own page.</p>
         <p><strong>New in 1.20:</strong> A system restart no longer counts as an app crash. Your setup stays as it is.</p>
         <p><strong>New in 1.19:</strong> Results show right on the page, with no pop up messages. More apps lists all our apps.</p>
         <p><strong>New in 1.18:</strong> Settings choices open in a drawer, so pages are shorter.</p>
-        <p><strong>New in 1.17:</strong> Language names fit. They do not break inside a word.</p>
-        <p><strong>New in 1.14:</strong> Text sizes are simpler and easier to read.</p>
-        <p><strong>New in 1.13:</strong> Page titles are smaller. More of each page fits on the screen.</p>
-        <p><strong>New in 1.12:</strong> Settings is tidier. About and widgets have pages of their own. Privacy, Help and About are at the end.</p>
         <dl class="rows plate">
-          <div><dt>Look</dt><dd>Opens a drawer. Choose Follow the phone (Light by day, Dark at night), Light, Dark or Black. Black is true black for OLED screens and dark rooms. A new install follows the phone. If you updated from an old version that never saved a look, Hush Hour stays in Dark until you pick one.</dd></div>
-          <div><dt>Sleep timer</dt><dd>Opens a drawer. Pick the time of the fade at the end: 5 minutes, 10 minutes, gentle (the default) or 20 minutes, very slow. The drawer also says why the sound fades.</dd></div>
-          <div><dt>Sound</dt><dd>Four switches: Rare moments, Keep it quiet (a soft ceiling on loudness), Pause when headphones come out and Play along with other apps. A note, Good to know, asks you to keep the phone a little away from your head.</dd></div>
-          <div><dt>Language</dt><dd>It is in the Look group. Pick the language of the app from the list, or choose Follow the phone. The choice is for Hush Hour only. The phone stays as it is. The same choice is in Android settings, Apps, Hush Hour, Language.</dd></div>
+          <div><dt>Look</dt><dd>Opens a drawer with pictures. Choose Follow the phone (Light by day, Dark at night), Light, Dark or Black. Black is true black for OLED screens and dark rooms. A new install follows the phone. If you updated from an old version that never saved a look, Hush Hour stays in Dark until you pick one.</dd></div>
+          <div><dt>Language</dt><dd>Pick the language of the app from the list, or choose Follow the phone. The choice is for Hush Hour only. The phone stays as it is. The same choice is in Android settings, Apps, Hush Hour, Language.</dd></div>
+          <div><dt>How Hush Hour works</dt><dd>A moving picture of the timer and the fade. The sounds play at one level, the level falls slowly over the last minutes, then the sound stops by itself. A question on the page says why the sound fades.</dd></div>
+          <div><dt>Sleep timer</dt><dd>Opens a drawer. Pick how long the fade at the end takes: 5 minutes, 10 minutes, gentle (the default) or 20 minutes, very slow. The timer chips on Sounds set the time of the timer itself.</dd></div>
+          <div><dt>Sound</dt><dd>The row says how many of the four switches are on. The page has Rare moments, Keep it quiet (a soft ceiling on loudness), Pause if unplugged and Play with other apps. A note, Good to know, asks you to keep the phone a little away from your head.</dd></div>
           <div><dt>Widget</dt><dd>Opens a page where you add the widget. The widget plays and pauses the sound from your home screen.</dd></div>
+          <div><dt>Pro</dt><dd>The row says See what Pro adds, or Unlocked. Thank you. The page has Get Pro, what you get, what stays free, Restore purchase and who pays. Pro is one payment on Google Play.</dd></div>
           <div><dt>More apps</dt><dd>Opens a page with the other apps by Zanoshky.</dd></div>
-          <div><dt>Privacy</dt><dd>Shows the promises as red ban chips. Shows every permission that the app holds, and why.</dd></div>
-          <div><dt>Help</dt><dd>Three rows that open in your browser: User guide, Report a bug or ask for a feature, and Privacy policy.</dd></div>
+          <div><dt>Privacy</dt><dd>Shows the promises as red ban chips. Shows the three permissions that the app holds, and why: play in the background, keep the phone awake and Google Play purchases. It also says that the internet is denied by design.</dd></div>
+          <div><dt>Help</dt><dd>Three rows that open in your browser: User guide, Report a bug or idea, and Privacy policy. Under them, a question says what is in the debug bundle. Share debug bundle makes one file for a bug report, with no names, titles or typed text in it.</dd></div>
           <div><dt>About Hush Hour</dt><dd>The last row. It shows the version. It opens a page with Your data and Credits. Your data says where the app keeps your mixes and settings. It also says that Hush Hour is for rest and not for medical care. Credits say where the recordings and the fonts come from.</dd></div>
         </dl>
       </div>
@@ -255,17 +259,20 @@ page("faq.html", "Questions", "Answers to common questions about Hush Hour, and 
     <h1>Questions and fixes</h1>
 
     <h2>Which version is the latest? Is the app still updated?</h2>
-    <p>The latest version is 1.25 (build 47). It is on Google Play now. No newer version waits for release. Hush Hour is free, with an optional Pro. <a href="changelog.html">What's new</a> lists every version. For a fix, see the <a href="runbook.html">runbook</a>. For short how to steps, see the <a href="cookbook.html">cookbook</a>.</p>
+    <p>The latest version is 1.32 (build 54). It is on Google Play now. No newer version waits for release. Hush Hour is free, with an optional Pro. <a href="changelog.html">What's new</a> lists every version. For a fix, see the <a href="runbook.html">runbook</a>. For short how to steps, see the <a href="cookbook.html">cookbook</a>.</p>
 
     <h2>The sound stops after a while</h2>
     <p>First check the timer chips on Sounds. The default is 45 minutes. Pick All night to keep the sound on.</p>
     <p>If the sound stops before the timer ends, your phone can close apps to save battery. Open Android settings, Apps, Hush Hour, Battery, and choose Unrestricted. Some phones (Xiaomi, Huawei, Samsung) have their own extra battery lists. <a href="https://dontkillmyapp.com">dontkillmyapp.com</a> shows the steps for each phone.</p>
 
     <h2>It paused on its own</h2>
-    <p>A call, an alarm or another app that plays sound pauses Hush Hour. It comes back after a call. If you take out the headphones, it also pauses. To change both, open Settings, Sound.</p>
+    <p>A call, an alarm or another app that plays sound pauses Hush Hour. It comes back after a call. If you take out the headphones, it also pauses. To change both, open Settings, Sound: Pause if unplugged and Play with other apps. A change works at once, also while a sound plays.</p>
 
     <h2>It is too loud or too quiet</h2>
     <p>Use the Overall level slider in Your mix on Sounds. Use the volume buttons of your phone. Keep it quiet sets a soft ceiling. If the phone is far away and you need more sound, turn it off in Settings, Sound.</p>
+
+    <h2>I paused. Why does the dial show less than I picked?</h2>
+    <p>The timer keeps its time while you pause. The dial and the notification show the time that is left, and play carries on with it. To start the full time again, tap the chosen timer chip on Sounds.</p>
 
     <h2>Where did my mixes go?</h2>
     <p>Saved mixes are on Mixes, under Yours. Mixes is in the bar at the foot of the screen. Settings is the last item in that bar.</p>
@@ -342,7 +349,7 @@ page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few
     <h2>Play a sound and sleep</h2>
     <ol>
       <li>Open Hush Hour. You are on <strong>Sounds</strong>.</li>
-      <li>Press the round <strong>Play</strong> key under the dial. Soft rain on the roof plays.</li>
+      <li>Press the round <strong>Play</strong> key under the dial. Soft rain plays.</li>
       <li>Check the timer chips. The default is <strong>45 min</strong>.</li>
     </ol>
     <p>The sound fades out near the end of the timer. The dial shows <strong>Silent by</strong> and the clock time.</p>
@@ -412,13 +419,13 @@ page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few
     <h2>Play under a podcast or an audiobook</h2>
     <ol>
       <li>Open <strong>Settings</strong>, then <strong>Sound</strong>.</li>
-      <li>Switch <strong>Play along with other apps</strong> on.</li>
+      <li>Switch <strong>Play with other apps</strong> on.</li>
     </ol>
 
     <h2>Keep the sound when the headphones come out</h2>
     <ol>
       <li>Open <strong>Settings</strong>, then <strong>Sound</strong>.</li>
-      <li>Switch <strong>Pause when headphones come out</strong> off.</li>
+      <li>Switch <strong>Pause if unplugged</strong> off.</li>
     </ol>
 
     <h2>Change the look</h2>
@@ -447,7 +454,7 @@ page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few
       <li>Open <strong>Settings</strong>, then <strong>Privacy</strong>.</li>
       <li>Read <strong>Promises</strong> and <strong>Permissions</strong>.</li>
     </ol>
-    <p>The page lists <strong>Play in the background</strong> and <strong>Keep the phone awake</strong>. It also says <strong>Internet: denied by design</strong>.</p>
+    <p>The page lists <strong>Play in the background</strong>, <strong>Keep the phone awake</strong> and <strong>Google Play purchases</strong>. It also says <strong>Internet: denied by design</strong>.</p>
 
     <h2>Find the version and the credits</h2>
     <ol>
@@ -456,9 +463,35 @@ page("cookbook.html", "Cookbook", "Short recipes for Hush Hour. Each takes a few
     </ol>
     <p>The page has <strong>Your data</strong> and <strong>Credits</strong>.</p>
 
+    <h2>Pause and carry on</h2>
+    <ol>
+      <li>Press <strong>Pause</strong> while the timer runs.</li>
+      <li>Press <strong>Play</strong> later.</li>
+    </ol>
+    <p>The dial shows the time that is left, and the sound carries on with it. To start the full time again, tap the chosen timer chip.</p>
+
+    <h2>Restore Pro on a new phone</h2>
+    <ol>
+      <li>Sign in to the same Google account in Google Play.</li>
+      <li>Open <strong>Settings</strong>. Tap <strong>See what Pro adds</strong>, then <strong>Restore purchase</strong>.</li>
+    </ol>
+
+    <h2>See how the timer and the fade work</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>.</li>
+      <li>Tap <strong>How Hush Hour works</strong>. A moving picture shows the timer and the fade.</li>
+    </ol>
+
+    <h2>Share a debug bundle</h2>
+    <ol>
+      <li>Open <strong>Settings</strong>. Under <strong>Help</strong>, tap <strong>Share debug bundle</strong>.</li>
+      <li>Pick an app to send the file with, or attach it to your report.</li>
+    </ol>
+    <p>The file holds the app version, the phone model, which settings are on and the last events. It holds no names, titles or typed text.</p>
+
     <h2>Report a bug</h2>
     <ol>
-      <li>Open <strong>Settings</strong>. Under <strong>Help</strong>, tap <strong>Report a bug or ask for a feature</strong>.</li>
+      <li>Open <strong>Settings</strong>. Under <strong>Help</strong>, tap <strong>Report a bug or idea</strong>.</li>
       <li>Your browser opens the <a href="report.html">report page</a>. Follow the steps there.</li>
     </ol>
     </div>
@@ -481,13 +514,19 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
     <h2>The sound paused on its own</h2>
     <dl class="rows plate">
       <div><dt>Cause</dt><dd>A call, an alarm or another app that plays sound pauses Hush Hour. Taking out the headphones also pauses it.</dd></div>
-      <div><dt>Fix</dt><dd>Press <strong>Play</strong> again. To keep the sound when the headphones come out, open <strong>Settings</strong>, <strong>Sound</strong> and switch <strong>Pause when headphones come out</strong> off.</dd></div>
+      <div><dt>Fix</dt><dd>Press <strong>Play</strong> again. To keep the sound when the headphones come out, open <strong>Settings</strong>, <strong>Sound</strong> and switch <strong>Pause if unplugged</strong> off.</dd></div>
     </dl>
 
     <h2>The sound stops when I play a podcast</h2>
     <dl class="rows plate">
       <div><dt>Cause</dt><dd>Another app took the sound, and Hush Hour gave way.</dd></div>
-      <div><dt>Fix</dt><dd>Open <strong>Settings</strong>, <strong>Sound</strong>. Switch <strong>Play along with other apps</strong> on. Then press <strong>Play</strong>.</dd></div>
+      <div><dt>Fix</dt><dd>Open <strong>Settings</strong>, <strong>Sound</strong>. Switch <strong>Play with other apps</strong> on. Then press <strong>Play</strong>.</dd></div>
+    </dl>
+
+    <h2>The dial shows less time than I picked</h2>
+    <dl class="rows plate">
+      <div><dt>Cause</dt><dd>You paused. The timer keeps counting while you pause. The dial and the notification show the time that is left, and play carries on with it.</dd></div>
+      <div><dt>Fix</dt><dd>Tap the chosen timer chip on <strong>Sounds</strong>. The timer starts new with the full time.</dd></div>
     </dl>
 
     <h2>It is too quiet or too loud</h2>
@@ -552,7 +591,7 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
     <h2>Purchase and refund</h2>
     <dl class="rows plate">
       <div><dt>What you pay</dt><dd>Nothing for the app. Pro is one payment on Google Play. There is no subscription and no account.</dd></div>
-      <div><dt>I bought Pro on another phone</dt><dd>Sign in to the same Google account in Google Play. Install Hush Hour again. Open Settings, Pro and tap Restore purchase. You do not pay again. If you had Hush Hour before it was free, write to us for a code.</dd></div>
+      <div><dt>I bought Pro on another phone</dt><dd>Sign in to the same Google account in Google Play. Install Hush Hour again. Open Settings, tap See what Pro adds, then Restore purchase. You do not pay again. If you had Hush Hour before it was free, write to us for a code.</dd></div>
       <div><dt>I want a refund</dt><dd>Google Play handles refunds under its own rules. Ask Google Play first. If you are not sure what to do, write to <span class="mail">support@zanoski.com</span> (<a href="mailto:support@zanoski.com">write an email</a>).</dd></div>
     </dl>
 
@@ -563,7 +602,7 @@ page("runbook.html", "Runbook", "When something goes wrong in Hush Hour: the sig
 
     <h2>The app crashes or looks wrong</h2>
     <dl class="rows plate">
-      <div><dt>Fix</dt><dd>Check that you have the latest version, 1.25 (build 47), in Google Play. Restart the phone. If it still fails, <a href="report.html">report a bug</a> with the version, the phone model, the Android version and the steps.</dd></div>
+      <div><dt>Fix</dt><dd>Check that you have the latest version, 1.32 (build 54), in Google Play. Restart the phone. If it still fails, open <strong>Settings</strong>, tap <strong>Share debug bundle</strong> under <strong>Help</strong> and attach the file when you <a href="report.html">report a bug</a>. Add the version, the phone model, the Android version and the steps.</dd></div>
     </dl>
     </div>
 """)

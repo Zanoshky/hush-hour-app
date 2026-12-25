@@ -4,7 +4,7 @@
 
 <h1 align="center">Hush Hour</h1>
 
-<p align="center">Hush Hour plays white noise and sleep sounds from real recordings. The sleep timer fades the sound out. Pay once. No ads. It works offline.</p>
+<p align="center">Hush Hour plays white noise and sleep sounds from real recordings. The sleep timer fades the sound out. Free, with an optional one time Pro. No ads. It works offline.</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.hushhour&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dhush-hour-2026-11"><b>Google Play</b></a> ·
@@ -17,13 +17,13 @@
   <img src="docs/img/home-playing.jpg" width="320" alt="Hush Hour on Sounds when a sound plays. The screen shows the sleep timer dial with 45 minutes left, the pause key and the timer chips. Sounds and Mixes are in the bar at the foot.">
 </p>
 
-This repo is the public home for Hush Hour users. It has the user guide, bug reports and feature requests. The app is a paid Android app. Its source is not here.
+This repo is the public home for Hush Hour users. It has the user guide, bug reports and feature requests. The app is a free Android app with an optional Pro. Its source is not here.
 
 ## Quick start
 
 1. Install Hush Hour from Google Play. It runs on Android 10 or newer.
-2. Press play under the dial on Sounds. Soft rain on the roof starts. The sound fades out after 45 minutes.
-3. Scroll down. Tap the sound tiles to mix up to eight sounds. Each sound has its own slider.
+2. Press play under the dial on Sounds. Soft rain starts. The sound fades out after 45 minutes.
+3. Scroll down. Tap the sound tiles to mix two sounds, or up to eight with Pro. Each sound has its own slider.
 4. Pick a timer chip, or All night.
 5. Save the mix on Mixes, in the bar at the foot. Or start from one of nine ready made mixes.
 6. Tap the moon to dim the screen to black. Then sleep.
